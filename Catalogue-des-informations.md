@@ -9,7 +9,37 @@ Dans ce fichier:
 * Les colonnes des trois tables correspondent aux propriétés des classes listées ci-dessous
 ## Objets
 ### Personne
+* Nom
+* Prénom
+* Date de naissance
+* Pays de naissance
+* Nationalité(s)
+* Statut matrimonial
+* Formation
+* métier(s) exercé(s)
+* Métier exercé par le père
+* Métier exercé par la mère
+* Genre
+* Organisation politique ou association
+* Cause
 ### Formation
+* Personne
+* Type de formation
+* Nom de l'établissement
+* Discipline(s)
+* Degré
+* Pays
 ### Organisation ou association politique
-### Voie d'expression
+* Personne
+* Nom de l'association
+* Année de création
+* Thème
+### Voie d'expression (je pense que cela est faux)
+* Personne
+* Journal
+* Livre
+* Manifestation
+* Voie illégale
+* Théâtre
+* Politique
 ## Relations entre objets
