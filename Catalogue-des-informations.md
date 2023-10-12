@@ -35,6 +35,7 @@ Dans le but de déterminer si un type de formation est corrélé avec le militan
 * Année de création
 * Thème
 ### Voie d'expression (je pense que cela est faux)
+* Personne
 * Journal
 * Livre
 * Manifestation
