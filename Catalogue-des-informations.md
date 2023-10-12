@@ -25,19 +25,16 @@ Dans le but de déterminer si un type de formation est corrélé avec le militan
 * Organisation politique ou association
 * Cause
 ### Formation
-* Personne
 * Type de formation
 * Nom de l'établissement
 * Discipline(s)
 * Degré
 * Pays
 ### Organisation ou association politique
-* Personne
 * Nom de l'association
 * Année de création
 * Thème
 ### Voie d'expression (je pense que cela est faux)
-* Personne
 * Journal
 * Livre
 * Manifestation
