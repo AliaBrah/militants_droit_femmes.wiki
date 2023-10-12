@@ -8,6 +8,7 @@ Dans ce fichier:
 * Les lignes des quatre tables correspondent aux individus
 * Les colonnes des trois tables correspondent aux propriétés des classes listées ci-dessous
 ## Objets
+Dans le but de déterminer si un type de formation est corrélé avec le militantisme féministe, les objets ci-dessous et leurs propriétés ont été déterminé, afin de les mettre par la suite en relation. 
 ### Personne
 * Nom
 * Prénom
