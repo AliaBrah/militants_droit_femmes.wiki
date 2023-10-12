@@ -16,7 +16,7 @@ Dans ce fichier:
 * Nationalité(s)
 * Statut matrimonial
 * Formation
-* métier(s) exercé(s)
+* Métier(s) exercé(s)
 * Métier exercé par le père
 * Métier exercé par la mère
 * Genre
@@ -43,3 +43,8 @@ Dans ce fichier:
 * Théâtre
 * Politique
 ## Relations entre objets
+* Personne fait cette formation
+* Personne fait partie de cette organisation
+* Personne utilise cette voie d'expression
+* Personne qui utilise cette voie d'expression a fait cette formation
+* Personne qui a fait cette formation fait partie de cette organisation
