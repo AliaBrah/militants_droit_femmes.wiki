@@ -12,3 +12,4 @@ Dans ce fichier:
 ### Formation
 ### Organisation ou association politique
 ### Voie d'expression
+## Relations entre objets
