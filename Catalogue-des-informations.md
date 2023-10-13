@@ -9,7 +9,7 @@ Dans ce fichier:
 * Les colonnes des trois tables correspondent aux propriétés des classes listées ci-dessous
 ## Objets
 
-Dans le but de déterminer si un type de formation est corrélé avec le militantisme féministe, les objets ci-dessous et leurs propriétés ont été déterminé, afin de les mettre par la suite en relation. De plus, la voie d'expression des personnes et leur participation activité au sein d'une organisation politique est mise en relation avec la formation et l'engagement féministe. Cela, afin de déterminer si les voies d'expression et l'engagement dans des organisations sont les mêmes ou non par rapport à la formation suivie par les militants.
+Dans le but de déterminer si un type de formation est corrélé avec le militantisme féministe, les objets ci-dessous et leurs propriétés ont été déterminé, afin de les mettre par la suite en relation. De plus, la voie d'expression des personnes et leur activité au sein d'une organisation politique est mise en relation avec la formation et l'engagement féministe. Cela, dans le but de déterminer si les voies d'expression et l'engagement dans des organisations sont les mêmes ou non par rapport à la formation suivie par les militants.
 ### Personne
 * Nom
 * Prénom
