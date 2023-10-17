@@ -14,26 +14,28 @@ Dans le but de déterminer si un type de formation est corrélé avec le militan
 * Nom
 * Prénom
 * Date de naissance
-* Pays de naissance
-* Nationalité(s)
 * Statut matrimonial
-* Formation
-* Métier(s) exercé(s)
-* Métier exercé par le père
-* Métier exercé par la mère
 * Genre
-* Organisation politique ou association
 * Cause
 ### Formation
 * Type de formation
 * Nom de l'établissement
 * Discipline(s)
 * Degré
-* Pays
 ### Organisation ou association politique
 * Nom de l'association
 * Année de création
 * Thème
+### Pays
+* Nom
+* Continent
+* Zone géographique
+### Métier
+* Nom
+### Métier exercé par le père
+* Nom
+### Métier exercé par la mère
+* Nom
 ### Voie d'expression (je pense que cela est faux)
 * Personne
 * Journal
