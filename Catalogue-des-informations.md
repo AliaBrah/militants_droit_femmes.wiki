@@ -36,14 +36,6 @@ Dans le but de déterminer si un type de formation est corrélé avec le militan
 * Nom
 ### Métier exercé par la mère
 * Nom
-### Voie d'expression (je pense que cela est faux)
-* Personne
-* Journal
-* Livre
-* Manifestation
-* Voie illégale
-* Théâtre
-* Politique
 ## Relations entre objets
 * Personne fait cette formation
 * Personne fait partie de cette organisation
