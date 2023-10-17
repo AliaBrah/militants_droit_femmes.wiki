@@ -1,7 +1,7 @@
 # Catalogue des informations
 Ce catalogue contient une liste de classes d'objets, ainsi que leurs propriétés et leurs relations.
 
-Pour les individus ou instances voir les exemples que contient [ce fichier](https://github.com/AliaBrah/militants_droit_femmes/blob/main/militants_droit_femmes.xlsx).
+Pour les individus ou instances voir les exemples que contient [ce fichier](https://github.com/AliaBrah/militants_droit_femmes/blob/main/militants_droit_femmes.xlsx)
 
 Dans ce fichier:
 * Chaque table correspond à une classe (Personne, Formation, Organisation politique, Voie d'expression)
