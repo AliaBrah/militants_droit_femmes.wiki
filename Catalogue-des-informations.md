@@ -46,8 +46,8 @@ Par "Métier", on entend: une profession caractérisée par une spécificité ex
 ### Métier exercé par la mère (je pense que je peux représenter cette relation sans en faire un objet mais dans la modélisation du diagramme de classe)
 * Nom
 * Définition
-## Relations entre objets
-# Relations qui se déroulent dans le temps
+# Relations entre objets
+## Relations qui se déroulent dans le temps
 * Personne fait cette Formation
 * Personne exerce ce Métier
 * Personne fait partie de cette Organisation ou association politique
@@ -55,5 +55,5 @@ Par "Métier", on entend: une profession caractérisée par une spécificité ex
 * Personne exerce ce Métier dans ce Pays
 * Personne qui a fait cette formation fait partie de cette organisation
 
-# Relations durables
+## Relations durables
 * 
