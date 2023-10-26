@@ -32,10 +32,13 @@ Dans le but de déterminer si un type de formation est corrélé avec le militan
 * Zone géographique
 ### Métier
 * Nom
-### Métier exercé par le père
+* Définition
+### Métier exercé par le père (je pense que je peux représenter cette relation sans en faire un objet mais dans la modélisation du diagramme de classe)
 * Nom
-### Métier exercé par la mère
+* Définition
+### Métier exercé par la mère (je pense que je peux représenter cette relation sans en faire un objet mais dans la modélisation du diagramme de classe)
 * Nom
+* Définition
 ## Relations entre objets
 * Personne fait cette formation
 * Personne fait partie de cette organisation
