@@ -11,26 +11,32 @@ Dans ce fichier:
 
 Dans le but de déterminer si un type de formation est corrélé avec le militantisme féministe, les objets ci-dessous et leurs propriétés ont été déterminé, afin de les mettre par la suite en relation. De plus, la voie d'expression des personnes et leur activité au sein d'une organisation politique est mise en relation avec la formation et l'engagement féministe. Cela, dans le but de déterminer si les voies d'expression et l'engagement dans des organisations sont les mêmes ou non par rapport à la formation suivie par les militants.
 ### Personne
+Par "Personne", on entend: les individus de l'espèce humaine.
 * Nom
 * Prénom
 * Date de naissance
 * Statut matrimonial
 * Genre
 * Cause
-### Formation
+### Formation Professionnelle
+Par "Formation Professionnelle", on entend: le processus par lequel, on apprend les connaissances nécessaires à l'exercice d'une activité.
+Cet objet regroupe 
 * Type de formation
 * Nom de l'établissement
 * Discipline(s)
 * Degré
 ### Organisation ou association politique
+Par "Organisation ou association politique", on entend: un groupe existant indépendamment de l'État, organisé pour poursuivre un but ou un intérêt commun de nature politique, auquel la majorité des membres ont adhéré librement.
 * Nom de l'association
 * Année de création
 * Thème
 ### Pays
+Par "Pays", on entend: un territoire d'une nation délimité par des frontières et constituant une entité géographique.
 * Nom
 * Continent
 * Zone géographique
 ### Métier
+Par "Métier", on entend: une profession caractérisée par une spécificité exigeant un apprentissage, de l'expérience.
 * Nom
 * Définition
 ### Métier exercé par le père (je pense que je peux représenter cette relation sans en faire un objet mais dans la modélisation du diagramme de classe)
