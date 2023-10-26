@@ -30,6 +30,7 @@ Par "Organisation ou association politique", on entend: un groupe existant indé
 * Nom de l'association
 * Année de création
 * Thème
+* Définition
 ### Pays
 Par "Pays", on entend: un territoire d'une nation délimité par des frontières et constituant une entité géographique.
 * Nom
@@ -46,8 +47,13 @@ Par "Métier", on entend: une profession caractérisée par une spécificité ex
 * Nom
 * Définition
 ## Relations entre objets
-* Personne fait cette formation
-* Personne fait partie de cette organisation
-* Personne utilise cette voie d'expression
-* Personne qui utilise cette voie d'expression a fait cette formation
+# Relations qui se déroulent dans le temps
+* Personne fait cette Formation
+* Personne exerce ce Métier
+* Personne fait partie de cette Organisation ou association politique
+* Personne fait cette Formation dans ce Pays
+* Personne exerce ce Métier dans ce Pays
 * Personne qui a fait cette formation fait partie de cette organisation
+
+# Relations durables
+* 
