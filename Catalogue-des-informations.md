@@ -48,12 +48,15 @@ Par "Métier", on entend: une profession caractérisée par une spécificité ex
 * Définition
 # Relations entre objets
 ## Relations qui se déroulent dans le temps
-* Personne fait cette Formation
-* Personne exerce ce Métier
-* Personne fait partie de cette Organisation ou association politique
-* Personne fait cette Formation dans ce Pays
-* Personne exerce ce Métier dans ce Pays
-* Personne qui a fait cette formation fait partie de cette organisation
+* Personne fait cette Formation: _Nawal El Saadawi fait une formation en médecine_
+* Personne exerce ce Métier: _Simone de Beauvoir exerce le métier d'enseignante_
+* Personne fait partie de cette Organisation ou association politique: _Jacqueline Berenstein-Wavre fait partie du Parti socialiste_
+* Personne fait cette Formation dans ce Pays: _Nawal El Saadawi fait une formation en médecine en Égypte_
+* Personne exerce ce Métier dans ce Pays: _Simone de Beauvoir exerce le métier d'enseignante en France_
+* Personne qui a fait cette Formation fait partie de cette Organisation ou association politique: _Nawal El Saadawi a fait une formation en médecine et fait partie de l'Association de la solidarité des femmes arabes_
 
 ## Relations durables
-* 
+* Personne est née dans Pays: _Idola Saint-Jean est née au Canada_
+* Personne est née à Date: _Simone de Beauvoir est née le 9 janvier 1908_
+* Personne a un père qui a exercé ce Métier: _Idola Saint-Jean a un père qui a exercé le métier d'avocat_
+* Personne a une mère qui a exercé ce Métier: _Jacqueline Berenstein-Wavre a une mère qui a exercé le métier d'infirmière_
