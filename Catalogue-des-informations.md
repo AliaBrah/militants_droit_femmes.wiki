@@ -21,13 +21,13 @@ Par "Personne", on entend: les individus de l'espèce humaine.
 ### Formation Professionnelle
 Par "Formation Professionnelle", on entend: le processus par lequel, on apprend les connaissances nécessaires à l'exercice d'une activité.
 Cet objet regroupe 
-* Type de formation
+* Type
 * Nom de l'établissement
 * Discipline(s)
 * Degré
 ### Organisation ou association politique
 Par "Organisation ou association politique", on entend: un groupe existant indépendamment de l'État, organisé pour poursuivre un but ou un intérêt commun de nature politique, auquel la majorité des membres ont adhéré librement.
-* Nom de l'association
+* Nom
 * Année de création
 * Thème
 * Définition
