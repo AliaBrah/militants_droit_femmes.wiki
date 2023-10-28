@@ -40,6 +40,10 @@ Par "Pays", on entend: un territoire d'une nation délimité par des frontières
 Par "Métier", on entend: une profession caractérisée par une spécificité exigeant un apprentissage, de l'expérience.
 * Nom
 * Définition
+### Activité militante
+Par "Activité militante", on entend: la participation d'une manière active à une lutte pour une cause.
+* Thème
+* Canal d'expression
 ### Métier exercé par le père (je pense que je peux représenter cette relation sans en faire un objet mais dans la modélisation du diagramme de classe)
 * Nom
 * Définition
