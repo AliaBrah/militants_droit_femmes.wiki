@@ -70,6 +70,7 @@ Par "Activité militante", on entend: la participation d'une manière active à 
 # Conceptualisation des relations selon le modèle conceptuel
 * personne(_pk_personne_, nom, prenom, statut_matrimonial, genre, **fk_naissance**)
 * metier(_pk_metier_, nom, definition)
+* pays(_pk_pays_, nom, continent, zone geographique)
 * organisation et association politique(_pk_organisation_, nom, année_de_creation, thème, définition, **fk_pays**)
 * naissance(_pk_naissance_, date, **fk_pays**)
 * formation professionnelle(_pk_formation_, type, nom_de_l'etablissement, discipline, degré, **fk_pays**)
