@@ -29,7 +29,6 @@ Cet objet regroupe
 Par "Organisation ou association politique", on entend: un groupe existant indépendamment de l'État, organisé pour poursuivre un but ou un intérêt commun de nature politique, auquel la majorité des membres ont adhéré librement.
 * Nom
 * Année de création
-* Thème
 * Définition
 ### Pays
 Par "Pays", on entend: un territoire d'une nation délimité par des frontières et constituant une entité géographique.
