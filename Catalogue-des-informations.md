@@ -66,3 +66,6 @@ Par "Activité militante", on entend: la participation d'une manière active à 
 * Personne est née à Date: _Simone de Beauvoir est née le 9 janvier 1908_
 * Personne a un père qui a exercé ce Métier: _Idola Saint-Jean a un père qui a exercé le métier d'avocat_
 * Personne a une mère qui a exercé ce Métier: _Jacqueline Berenstein-Wavre a une mère qui a exercé le métier d'infirmière_
+
+## Relations selon le modèle conceptuel
+* 
