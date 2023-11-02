@@ -58,6 +58,8 @@ Par "Activité militante", on entend: la participation d'une manière active à 
 * Personne fait cette Formation dans ce Pays: _Nawal El Saadawi fait une formation en médecine en Égypte_
 * Personne exerce ce Métier dans ce Pays: _Simone de Beauvoir exerce le métier d'enseignante en France_
 * Personne qui a fait cette Formation fait partie de cette Organisation ou association politique: _Nawal El Saadawi a fait une formation en médecine et fait partie de l'Association de la solidarité des femmes arabes_
+* Personne a fait cette Formation et exerce ce Métier participe à cette Activité militante: _Idola Saint-Jean a comme degré de formation l'école normale et exerce le métier d'enseignante et milite pour le suffrage féminin_
+* Personne a fait cette Formation et exerce ce Métier participe à cette Activité militante via cette Organisation ou association politique: _Jacqueline Berenstein-Wavre a une formation universitaire en sciences sociales et exerce le métier d'enseignante et milite pour le suffrage féminin via le Parti socialiste suisse_
 
 ## Relations durables
 * Personne est née dans Pays: _Idola Saint-Jean est née au Canada_
