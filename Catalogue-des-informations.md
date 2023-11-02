@@ -67,5 +67,11 @@ Par "Activité militante", on entend: la participation d'une manière active à 
 * Personne a un père qui a exercé ce Métier: _Idola Saint-Jean a un père qui a exercé le métier d'avocat_
 * Personne a une mère qui a exercé ce Métier: _Jacqueline Berenstein-Wavre a une mère qui a exercé le métier d'infirmière_
 
-## Relations selon le modèle conceptuel
-* 
+# Conceptualisation des relations selon le modèle conceptuel
+* personne(_pk_personne_, nom, prenom, statut_matrimonial, genre, **fk_naissance**)
+* metier(_pk_metier_, nom, definition)
+* organisation et association politique(_pk_organisation_, nom, année_de_creation, thème, définition, **fk_pays**)
+* naissance(_pk_naissance_, date, **fk_pays**)
+* formation professionnelle(_pk_formation_, type, nom_de_l'etablissement, discipline, degré, **fk_pays**)
+* activite militante(_pk_activite_, theme, canal_d'expression, **fk_organisation**)
+* poursuite(_fk_poursuite_, **fk_personne**, **fk_formation**, **fk_metier**, **fk_organisation**, **fk_activite**, annee_de_debut, annee_de_fin) 
