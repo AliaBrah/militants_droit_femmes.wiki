@@ -76,4 +76,4 @@ Par "Activité militante", on entend: la participation d'une manière active à 
 * activite_militante(_pk_activite_, theme, canal_d'expression, **fk_organisation**)
 * poursuite(_fk_poursuite_, **fk_personne**, **fk_formation**, **fk_organisation**, annee_de_debut, annee_de_fin)
 * relation_metier_personne(_pk_relation_mp_,**fk_personne**, **fk_metier**)
-* relation_activite_militante_organisation(_pk_relation_ao_,**fk_personne**,**fk_activite**,**fk_organisation**)
+* relation_activite_militante_organisation(_pk_relation_ao_,**fk_personne**,**fk_activite**,**fk_poursuite**)
