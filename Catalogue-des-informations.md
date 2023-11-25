@@ -43,12 +43,10 @@ Par "Métier", on entend: une profession caractérisée par une spécificité ex
 Par "Activité militante", on entend: la participation d'une manière active à une lutte pour une cause.
 * Thème
 * Canal d'expression
-### Métier exercé par le père (je pense que je peux représenter cette relation sans en faire un objet mais dans la modélisation du diagramme de classe)
-* Nom
-* Définition
-### Métier exercé par la mère (je pense que je peux représenter cette relation sans en faire un objet mais dans la modélisation du diagramme de classe)
-* Nom
-* Définition
+### Parents
+Par "Parents", on entend: Les deux personnes qui ont engendré ou adopté un ou plusieurs enfants.
+* Nom mère
+* Nom père
 # Relations entre objets
 ## Relations qui se déroulent dans le temps
 * Personne fait cette Formation: _Nawal El Saadawi fait une formation en médecine_
