@@ -1,1 +1,1 @@
-Cette page a pour but d'expliquer et d'expliciter les différents objets et leur relations qui sont représentés sur le modèle conceptuel.
+Cette page a pour but d'expliquer et d'expliciter les différents objets et leur relations qui sont représentés sur le [modèle conceptuel](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Essai_modele.drawio)
