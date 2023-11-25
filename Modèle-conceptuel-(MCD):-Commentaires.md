@@ -14,5 +14,6 @@ Un territoire d'une nation délimité par des frontières et constituant une ent
 # Parents
 Les deux personnes qui ont engendré ou adopté un ou plusieurs enfants (_persistent item_).
 # Naissance
-Commencement de la vie indépendante pour un être vivant, au sortir de l'organisme maternel.
+Commencement de la vie indépendante pour un être vivant, au sortir de l'organisme maternel (_temporal entity_).
 # Poursuite
+(_temporal entity_)
