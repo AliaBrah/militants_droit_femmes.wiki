@@ -1,5 +1,5 @@
 # Conceptualisation des relations selon le modèle conceptuel
-Cette page a pour but de conceptualiser la base de donnée. 
+Cette page a pour but de conceptualiser la [base de données](https://github.com/AliaBrah/militants_droit_femmes/blob/main/militant.db) 
 * personne(_pk_personne_, nom, prenom, statut_matrimonial, genre, **fk_naissance**)
 * metier(_pk_metier_, nom, definition)
 * pays(_pk_pays_, nom, continent, zone geographique)
