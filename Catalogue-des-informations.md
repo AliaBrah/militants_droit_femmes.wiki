@@ -20,7 +20,6 @@ Par "Personne", on entend: les individus de l'espèce humaine.
 * Cause
 ### Formation Professionnelle
 Par "Formation Professionnelle", on entend: le processus par lequel, on apprend les connaissances nécessaires à l'exercice d'une activité.
-Cet objet regroupe 
 * Type
 * Nom de l'établissement
 * Discipline(s)
