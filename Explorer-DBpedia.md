@@ -12,3 +12,9 @@ where {
 }
 GROUP BY ?p
 ORDER BY DESC (?effectif)
+
+### donne moi tous les objets dont parle la liste
+select ?o
+where {
+<http://dbpedia.org/resource/List_of_women's_rights_activists> <http://dbpedia.org/ontology/wikiPageWikiLink> ?o
+}
