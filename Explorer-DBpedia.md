@@ -13,8 +13,27 @@ where {
 GROUP BY ?p
 ORDER BY DESC (?effectif)
 
-### donne moi tous les objets dont parle la liste
-select ?o
-where {
-<http://dbpedia.org/resource/List_of_women's_rights_activists> <http://dbpedia.org/ontology/wikiPageWikiLink> ?o
-}
+### trouver les propriétés
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbp: <http://dbpedia.org/property/>
+SELECT ?p1 (COUNT(*) as ?eff)
+WHERE { 
+    {
+          {<http://dbpedia.org/resource/List_of_women's_rights_activists> ?p ?o1.}
+      UNION
+          {dbr:List_of_feminists ?p ?o1.}
+      UNION
+          {?o1 ?p dbr:feminist.}
+    }
+?o1 a dbo:Person;
+dbp:birthDate | dbo:birthDate ?birthDate;
+    ?p1 ?o2.
+BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+  }
+GROUP BY ?p1
+ORDER BY DESC(?eff)
+
+LIMIT 1000
+
+
+
