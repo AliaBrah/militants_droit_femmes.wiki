@@ -102,7 +102,7 @@ SELECT DISTINCT ?o1 ?target (str(?label) as ?name)
 ORDER BY ?birthYear
 }
 
-### liste personne leur formation
+### liste personne leur discipline étudiée.
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
