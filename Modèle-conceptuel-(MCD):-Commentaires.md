@@ -40,15 +40,15 @@ La propriété de cet objet est la suivante: nom.
 Grade, conféré par un diplôme national de l'enseignement.
 ### Propriétés
 La propriété de cet objet est la suivante: nom.
-#**Temporal entity**
+# **Temporal entity**
 Ces objets ont comme propriétés de marquer une relation dans le temps. Ils ont donc tous comme propriétés: année de début et/ou année de fin.
-##Naissance
+## Naissance
 Commencement de la vie indépendante pour un être vivant, au sortir de l'organisme maternel.
-##Poursuite
+## Poursuite
 C'est le fait d'avoir exercé tel ou tel métier.
-##Formation professionnelle
+## Formation professionnelle
 Le processus par lequel, on apprend les connaissances nécessaires à l'exercice d'une activité.
-##Membre
+## Membre
 C'est le fait d'être membre de telle organisation ou association politique lors d'une durée déterminée.
-##Activité
+## Activité
 La participation d'une manière active à une lutte pour une cause.
