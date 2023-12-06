@@ -52,3 +52,4 @@ Le processus par lequel, on apprend les connaissances nécessaires à l'exercice
 C'est le fait d'être membre de telle organisation ou association politique lors d'une durée déterminée.
 ## Activité
 La participation d'une manière active à une lutte pour une cause.
+# Relations entre les objets
