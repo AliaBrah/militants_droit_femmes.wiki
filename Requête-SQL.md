@@ -52,16 +52,16 @@
 ## Niveau de formation des militantes pour le droits des femmes
     SELECT p.nom , p.prénom , d.nom , d2.nom , e.nom, fp.date_debut, fp.date_fin 
     FROM personne p 
-    JOIN formation_professionnelle fp 
-     ON (p.pk_personne = fp.fk_personne) -- jointure table personne et table poursuite de la formation
-    JOIN degre d 
-     ON (d.pk_degre = fp.fk_degre) -- jointure table pousite formation et degré de formation
-    JOIN etablissement e 
-     ON (e.pk_etablissement = fp.fk_etablissement) -- jointure table poursuite formation et l'établissement de formation
-    JOIN discipline d2 
-     ON (d2.pk_discipline = fp.fk_discipline) -- jointure table pousuite formation et la discipline étudiée
-   WHERE d.nom = 'Master'
-   ORDER BY p.nom;
+     JOIN formation_professionnelle fp 
+      ON (p.pk_personne = fp.fk_personne) -- jointure table personne et table poursuite de la formation
+     JOIN degre d 
+      ON (d.pk_degre = fp.fk_degre) -- jointure table pousite formation et degré de formation
+     JOIN etablissement e 
+      ON (e.pk_etablissement = fp.fk_etablissement) -- jointure table poursuite formation et l'établissement de formation
+     JOIN discipline d2 
+      ON (d2.pk_discipline = fp.fk_discipline) -- jointure table pousuite formation et la discipline étudiée
+    WHERE d.nom = 'Master'
+    ORDER BY p.nom;
 ### Créer la vue de la table précédente
     CREATE VIEW v_militante_avec_master as
     SELECT p.nom , p.prénom , d.nom as degre , d2.nom as discipline , e.nom as etablissement, fp.date_debut, fp.date_fin 
@@ -76,7 +76,7 @@
       ON (d2.pk_discipline = fp.fk_discipline) -- jointure table pousuite formation et la discipline étudiée
     WHERE d.nom = 'Master'
     ORDER BY p.nom;
-## médium par lequel les militantes militent / s'exprimer pour militer
+## médium par lequel les militantes s'expriment
     SELECT p.nom , p.prénom , n.date, a.annee_debut, tm.nom, m.theme 
     FROM personne p
 	JOIN naissance n 
