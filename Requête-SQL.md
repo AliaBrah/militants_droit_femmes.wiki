@@ -1,4 +1,4 @@
-## personnes membre d'une organisation entre 1900 et 1951
+## Personnes membre d'une organisation entre 1900 et 1951
     SELECT p2.nom, p2.prénom
     FROM  membre m join personne p2  
      ON (m.fk_personne = p2.pk_personne)
