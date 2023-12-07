@@ -51,7 +51,7 @@
     BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
           }
     }
-Cette requête donne un résultat de 713 personnes.
+Cette requête donne un résultat de 730 personnes.
 ## Demande pour trouver la liste des noms
     PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbp: <http://dbpedia.org/property/>
