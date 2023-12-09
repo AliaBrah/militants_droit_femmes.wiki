@@ -53,3 +53,7 @@ C'est le fait d'être membre de telle organisation ou association politique lors
 ## Activité
 La participation d'une manière active à une lutte pour une cause.
 # Relations entre les objets
+Cette partie a pour but d'expliciter les relations entre les différents objets.
+## Naissance d'une personne:
+Cette relation est composée de quatre cardinalités qui partent toutes de l'objet "Naissance":
+* 
