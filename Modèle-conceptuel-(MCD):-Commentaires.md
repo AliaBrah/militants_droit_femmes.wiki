@@ -55,5 +55,29 @@ La participation d'une manière active à une lutte pour une cause.
 # Relations entre les objets
 Cette partie a pour but d'expliciter les relations entre les différents objets.
 ## Naissance d'une personne:
-Cette relation est composée de quatre cardinalités qui partent toutes de l'objet "Naissance":
-* 
+Cette relation est composée de quatre cardinalités qui partent toutes de l'objet _Naissance_:
+* Une _Naissance_ est localisée dans un et un seul _Pays_.
+* Une _Naissance_ concerne un et un seul enfant qui est exprimé par l'objet _Personne_.
+* Une _Naissance_ concerne un et un seul père qui est exprimé par l'objet _Personne_.
+* Une _Naissance_ concerne une et une seule mère qui est exprimé par l'objet _Personne_.
+## Poursuite d'un métier par une personne:
+Cette relation est composée de deux cardinalités qui partent toutes de l'objet _Pousuite_:
+* Une _Poursuite_ concerne une et une seule _Personne_.
+* Une _Poursuite_ concerne un et un seul _Métier_. Cela signifie que si une personne possède plusieurs métiers, il y aura dans la base de donnée deux lignes.
+## Formation professionnelle suivie par une personne:
+Cette relation est composée de cinq cardinalités qui partent toutes de l'objet _Formation professionnelle_:
+* Une _Formation professionnelle_ est poursuivie par une et une seule _Personne_.
+* Une _Formation professionnelle_ est poursuivie dans un et un seul _Établissement_.
+* Une _Formation professionnelle_ concerne une et une seule _Discipline_.
+* Une _Formation professionnelle_ est localisée dans un et un seul _Pays_.
+* Une _Formation professionnelle_ est poursuivie jusqu'à un et un seul _Degré_.
+## Être membre d'une organisation ou association politique:
+Cette relation est composée de trois cardinalités qui partent toutes de l'objet _Membre_:
+* Être _Membre_ d'une organisation ou association politique concerne une et une seule _Personne_.
+* Être _Membre_ d'une organisation ou association politique concerne une et une seule _Organisation ou association politique_.
+* Être _Membre_ d'une organisation ou association politique place la personne à une et un seul _Rôle_.
+## Prendre part à une activité militante:
+Cette relation est composée de trois cardinalités qui partent toutes de l'objet _Activité_:
+* Une _Activité_ militante est effectuée par une et une seule _Personne_.
+* Une _Activité_ militante peut être effectué via une _Organisation ou association politique_. Cette relation n'est pas nécessaire.
+* Une _Activité_ militante est effectuée pour un et un seul _Militantisme_. L'objet _Militantisme_ est en relation avec le _Type de militantisme_, afin d'exprimer le médium par lequel est exprimé le militantisme. Cette relation n'est pas nécessaire.
