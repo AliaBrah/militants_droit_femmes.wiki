@@ -79,5 +79,5 @@ Cette relation est composée de trois cardinalités qui partent toutes de l'obje
 ## Prendre part à une activité militante:
 Cette relation est composée de trois cardinalités qui partent toutes de l'objet _Activité_:
 * Une _Activité_ militante est effectuée par une et une seule _Personne_.
-* Une _Activité_ militante peut être effectué via une _Organisation ou association politique_. Cette relation n'est pas nécessaire.
+* Une _Activité_ militante peut être effectuée via une _Organisation ou association politique_. Cette relation n'est pas nécessaire.
 * Une _Activité_ militante est effectuée pour un et un seul _Militantisme_. L'objet _Militantisme_ est en relation avec le _Type de militantisme_, afin d'exprimer le médium par lequel est exprimé le militantisme. Cette relation n'est pas nécessaire.
