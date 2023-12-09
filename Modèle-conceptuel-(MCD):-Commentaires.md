@@ -33,7 +33,7 @@ Branche de la connaissance pouvant donner matière à un enseignement.
 ### Propriétés
 La propriété de cet objet est la suivante: nom.
 ## Établissement scolaire ou académique
-Branche de la connaissance pouvant donner matière à un enseignement.
+Institution où l'on peut suivre des formations et des enseignements.
 ### Propriétés
 La propriété de cet objet est la suivante: nom.
 ## Degré d'études
