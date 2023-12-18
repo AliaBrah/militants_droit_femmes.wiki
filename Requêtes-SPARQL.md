@@ -174,6 +174,34 @@ Cette requête donne un résultat de 730 personnes.
     BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
       }
     }
+## demande date de naissance et personne née entre 1500 et 2000 (table passée en CSV sur mon ordi)
+
+    PREFIX dbr: <http://dbpedia.org/resource/>
+    PREFIX dbp: <http://dbpedia.org/property/>
+    PREFIX dbo: <http://dbpedia.org/ontology/>
+    SELECT DISTINCT ?o1  (str(?label) as ?name) ?birthYear
+    WHERE {
+    SELECT DISTINCT ?o1 ?birthDate ?birthYear ?label
+    WHERE { 
+    {
+     {<http://dbpedia.org/resource/List_of_women's_rights_activists> ?p ?o1.}
+    UNION
+      {dbr:List_of_feminists ?p ?o1.}
+    UNION
+      {?o1 ?p dbr:feminist.}
+    UNION
+     {?o1 ?p dbr:Feminism.}
+    }
+    ?o1 a dbo:Person;
+     dbp:birthDate | dbo:birthDate ?birthDate;
+    rdfs:label ?label.
+    BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+    FILTER ( (?birthYear >= 1500
+                && ?birthYear < 2005 )
+                && LANG(?label) = 'en') 
+      }
+    ORDER BY ?birthYear
+    }
 ## demande avec le label en Anglais pour nom et date de naissance.
 
 PREFIX dbr: <http://dbpedia.org/resource/>
