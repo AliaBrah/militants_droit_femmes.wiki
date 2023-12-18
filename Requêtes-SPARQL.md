@@ -153,27 +153,27 @@ Cette requête donne un résultat de 730 personnes.
 
 
 ## avec une donnée en plus y a 2030 personne et pas 730
-PREFIX dbr: <http://dbpedia.org/resource/>
-PREFIX dbp: <http://dbpedia.org/property/>
-PREFIX dbo: <http://dbpedia.org/ontology/>
-SELECT (COUNT(*) as ?effectif)
-WHERE {
-SELECT DISTINCT ?o1 ?birthDate ?birthYear
-WHERE { 
-{
+    PREFIX dbr: <http://dbpedia.org/resource/>
+    PREFIX dbp: <http://dbpedia.org/property/>
+    PREFIX dbo: <http://dbpedia.org/ontology/>
+    SELECT (COUNT(*) as ?effectif)
+    WHERE {
+    SELECT DISTINCT ?o1 ?birthDate ?birthYear
+     WHERE { 
+     {
      {<http://dbpedia.org/resource/List_of_women's_rights_activists> ?p ?o1.}
-  UNION
+    UNION
       {dbr:List_of_feminists ?p ?o1.}
-  UNION
+    UNION
       {?o1 ?p dbr:feminist.}
-   UNION 
+     UNION 
     {?o1 ?p dbr:Feminism.}
-}
-?o1 a dbo:Person;
-  dbp:birthDate | dbo:birthDate ?birthDate.
-BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+    }
+    ?o1 a dbo:Person;
+    dbp:birthDate | dbo:birthDate ?birthDate.
+    BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
       }
-}
+    }
 ## demande avec le label en Anglais pour nom et date de naissance.
 
 PREFIX dbr: <http://dbpedia.org/resource/>
