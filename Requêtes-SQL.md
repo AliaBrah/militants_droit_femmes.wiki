@@ -4,28 +4,31 @@
      ON (m.fk_personne = p2.pk_personne)
     WHERE m.annee_debut BETWEEN 1900 and 1951
     ORDER BY p2.nom ;
-## Personnes militant pour le droit des femmes qui sont fondatrices d'association
-    SELECT p2.nom, p2.prénom, o.nom as nom_organisation, m.annee_debut, m.annee_fin 
+## Personnes militant pour le droit des femmes qui sont fondatrices d'association et qui militent via celle-ci
+    -- personnes militant pour le droit des femmes qui sont fondatrices d'association et qui militent via leur organisation
+    SELECT p2.nom, p2.prénom, o.nom as nom_organisation, o.annee_de_creation as fondation_organisation, tm.nom as medium_d_expression, p.nom as pays_de_naissance
     FROM  membre m 
      JOIN personne p2 -- table membre organisation et personne  
       ON (m.fk_personne = p2.pk_personne) -- jointure personne et membre 
      JOIN organisation o  -- table membre organisation et personne  
-      ON (m.fk_organisation  = o.pk_organisation) -- membre et organisation 
-    WHERE m.fk_role = "1" -- 
-    ORDER BY p2.nom ;
-### Créer la vue de la table précédente
-    CREATE VIEW v_fondatrices_association as
-    SELECT p2.nom, p2.prénom, o.nom as nom_organisation, m.annee_debut, m.annee_fin 
-    FROM membre m 
-     JOIN personne p2 -- table membre organisation et personne  
-      ON (m.fk_personne = p2.pk_personne) -- jointure personne et membre 
-     JOIN organisation o  -- table membre organisation et personne  
-      ON (m.fk_organisation  = o.pk_organisation) -- membre et organisation 
-    WHERE m.fk_role = "1"
-    ORDER BY p2.nom ;
+      ON (m.fk_organisation  = o.pk_organisation) -- membre et organisation
+    JOIN activite a 
+      ON (a.fk_organisation = o.pk_organisation) -- jointure activité militante et l'organisation
+    JOIN militantisme m2 
+      ON (a.fk_militantisme = m2.pk_militantisme) -- jointure activité militante à type de militantisme
+    JOIN type_militantisme tm 
+     ON (m2.fk_type_militantisme = tm.pk_type_militantisme) -- jointure le militantisme au type d'expression
+    JOIN naissance n
+      ON (p2.pk_personne = n.fk_personne_enfant) -- jointure personne et naissance 
+    JOIN pays p 
+      ON (n.fk_pays_naissance_type = p.pk_pays) -- jointure pays et la naissance cela dans le but de faire apparaître le pays de naissance
+    WHERE m.fk_role = "1" AND a.fk_organisation NOTNULL -- conditions qui sont que le rôle doit être fondatrice et militantisme via l'organisation 
+    ORDER BY o.annee_de_creation ;
+
 ### Sélectionner la table
     SELECT *
     FROM v_fondatrices_association;
+
 ## Demande pour démontrer la profession du père des personnes militantes
     SELECT p.prénom, p.nom, n.fk_personne_père , m.nom 
     FROM personne p 
@@ -37,6 +40,7 @@
 	   ON (pm.fk_metier  = m.pk_metier) -- jointure poursuite métier avec le métier
     WHERE m.nom = 'Avocat.e' 
     ORDER BY p.nom;
+
 ### Créer la vue de la table précédente
     CREATE VIEW v_metier_pere as
     SELECT p.prénom, p.nom, m.nom as nom_metier_pere 
