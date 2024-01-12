@@ -4,12 +4,11 @@ Ce catalogue contient une liste des classes d'objets, ainsi que leurs propriét�
 Pour avoir un premier échantillons des individus ou instances, il faut se référer aux exemples que contient [ce fichier](https://github.com/AliaBrah/militants_droit_femmes/blob/main/militants_droit_femmes.xlsx). Ce dernier n'est pas exhaustif et il ne représente que le début de nos réflexions. Pour accéder au projet finit, il faut se référer à la page des [commentaires sur le MDC](https://github.com/AliaBrah/militants_droit_femmes/wiki/Commentaires-du-Modèle-conceptuel-(MCD)).
 
 Dans ce fichier:
-* Chaque table correspond à une classe (Personne, Formation, Organisation politique, Voie d'expression)
-* Les lignes des quatre tables correspondent aux individus
-* Les colonnes des trois tables correspondent aux propriétés des classes listées ci-dessous
+* Chaque table correspond à une classe (Personne, Formation, Organisation politique,...)
+* Les lignes des tables correspondent aux individus
+* Les colonnes des tables correspondent aux propriétés des classes
 ## Objets
-
-Dans le but de déterminer si un type de formation est corrélé avec le militantisme féministe, les objets ci-dessous et leurs propriétés ont été déterminé, afin de les mettre par la suite en relation. De plus, la voie d'expression des personnes et leur activité au sein d'une organisation politique est mise en relation avec la formation et l'engagement féministe. Cela, dans le but de déterminer si les voies d'expression et l'engagement dans des organisations sont les mêmes ou non par rapport à la formation suivie par les militants.
+Dans le but de déterminer si un type de formation est corrélé avec le militantisme féministe, les objets ci-dessous et leurs propriétés ont été déterminé, afin de les mettre par la suite en relation. Cette partie a pour but de faire une esquisse des classes d'objets qui peuvent être considéré comme immuable dans le temps pour notre analyse.
 ### Personne
 Par "Personne", on entend: les individus de l'espèce humaine.
 * Nom
@@ -17,12 +16,11 @@ Par "Personne", on entend: les individus de l'espèce humaine.
 * Date de naissance
 * Statut matrimonial
 * Genre
-* Cause
-### Formation Professionnelle
+### Formation professionnelle
 Par "Formation Professionnelle", on entend: le processus par lequel, on apprend les connaissances nécessaires à l'exercice d'une activité.
 * Type
 * Nom de l'établissement
-* Discipline(s)
+* Discipline
 * Degré
 ### Organisation ou association politique
 Par "Organisation ou association politique", on entend: un groupe existant indépendamment de l'État, organisé pour poursuivre un but ou un intérêt commun de nature politique, auquel la majorité des membres ont adhéré librement.
@@ -41,11 +39,7 @@ Par "Métier", on entend: une profession caractérisée par une spécificité ex
 ### Activité militante
 Par "Activité militante", on entend: la participation d'une manière active à une lutte pour une cause.
 * Thème
-* Canal d'expression
-### Parents
-Par "Parents", on entend: Les deux personnes qui ont engendré ou adopté un ou plusieurs enfants.
-* Nom mère
-* Nom père
+* Manière dont l'activité militante est exprimée
 
 # Relations entre objets
 ## Relations qui se déroulent dans le temps
@@ -61,5 +55,3 @@ Par "Parents", on entend: Les deux personnes qui ont engendré ou adopté un ou 
 ## Relations durables
 * Personne est née dans Pays: _Idola Saint-Jean est née au Canada_
 * Personne est née à Date: _Simone de Beauvoir est née le 9 janvier 1908_
-* Personne a un père qui a exercé ce Métier: _Idola Saint-Jean a un père qui a exercé le métier d'avocat_
-* Personne a une mère qui a exercé ce Métier: _Jacqueline Berenstein-Wavre a une mère qui a exercé le métier d'infirmière_
