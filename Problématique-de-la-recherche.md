@@ -1,1 +1,7 @@
-sda
+### Questionnements plus précis:
+S'il y a corrélation, des questionnements plus précis vont venir étoffer l'analyse, afin d'essayer de définir un _habitus_ des personnes militant pour le droit des femmes. C'est-à-dire que le but sera de déterminer s'il existe un profil type du militant ou de la militante pour le droit des femmes (même niveau de formation, même formation des parents, même engagement dans des organisation ou association politique, même voie d'expression politique,...).
+
+De plus, les questions suivantes auront pour but de mettre en place une cartographie des profils des militants sur trois niveaux: niveau historique, niveau géographique et niveau de la discipline étudiée:
+* Existe-t-il une disparité de la corrélation entre formation et militantisme entre les siècles ?
+* Existe-t-il une disparité de la corrélation entre formation et militantisme par rapport aux pays et ou aux zones géographiques ?
+* Existe-t-il une corrélation entre la discipline exercée et l'engagement pour le droit des femmes ?
