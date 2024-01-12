@@ -4,7 +4,7 @@ Cette page a pour but de conceptualiser la [base de données](https://github.com
 * degre(_pk_degre_, nom)
 * discipline(_pk_discipline_, nom)
 * etablissement(_pk_etablissement_, nom)
-* formation_professionnelle(_pk_formation_, annee_debut, annee_fin, **fk_personne_, **fk_etablissement**, **fk_discipline**, **fk_degre**, **fk_pays**)
+* formation_professionnelle(_pk_formation_, annee_debut, annee_fin, **fk_personne**, **fk_etablissement**, **fk_discipline**, **fk_degre**, **fk_pays**)
 * membre(_pk_membre_, etiquette, annee_debut, annee_fin, **fk_personne**, **fk_organisation**, **fk_role**)
 * metier(_pk_metier_, nom, definition)
 * militantisme(_pk_militantisme_, theme, **fk_type_militantisme**)
