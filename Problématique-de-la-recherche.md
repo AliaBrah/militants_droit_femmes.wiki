@@ -1,6 +1,7 @@
 # Problématique
 
-S'il y a corrélation, des questionnements plus précis vont venir étoffer l'analyse, afin d'essayer de définir un _habitus_ des personnes militant pour le droit des femmes. C'est-à-dire que le but sera de déterminer s'il existe un profil type du militant ou de la militante pour le droit des femmes (même niveau de formation, même formation des parents, même engagement dans des organisation ou association politique, même voie d'expression politique,...).
+La question principale de cette analyse est la suivante: existe-t-il un rapport entre le militantisme féministe et la formation ?
+En partant de l'hypothèse d'une corrélation, des questionnements plus précis vont venir étoffer l'analyse, afin d'essayer de définir un _habitus_ des personnes militant pour le droit des femmes. C'est-à-dire que le but sera de déterminer s'il existe un profil type du militant ou de la militante (même niveau de formation, même formation des parents, même engagement dans des organisation ou association politique, même voie d'expression politique,...).
 
 # Questions auxquelles la recherche doit répondre
 De plus, les questions suivantes auront pour but de mettre en place une cartographie des profils des militants sur trois niveaux: niveau historique, niveau géographique et niveau de la discipline étudiée:
