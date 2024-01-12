@@ -5,7 +5,7 @@ Ce projet a pour premier but de questionner la potentielle corrélation entre le
 Autrement dit: existe-t-il un rapport entre le militantisme féministe et la formation ?
 
 Pour cela l'analyse va se baser sur une [liste en français de militants pour le droit des femmes](https://fr.wikipedia.org/wiki/Liste_de_personnes_militant_pour_le_droit_des_femmes) et [une en anglais](https://en.wikipedia.org/wiki/List_of_women%27s_rights_activists).
-### Questionnements plus précis s'il y a corrélation
+### Questionnements plus précis:
 S'il y a corrélation, des questionnements plus précis vont venir étoffer l'analyse, afin d'essayer de définir un _habitus_ des personnes militant pour le droit des femmes. C'est-à-dire que le but sera de déterminer s'il existe un profil type du militant ou de la militante pour le droit des femmes (même niveau de formation, même formation des parents, même engagement dans des organisation ou association politique, même voie d'expression politique,...).
 
 De plus, les questions suivantes auront pour but de mettre en place une cartographie des profils des militants sur trois niveaux: niveau historique, niveau géographique et niveau de la discipline étudiée:
