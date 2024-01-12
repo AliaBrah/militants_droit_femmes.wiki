@@ -5,7 +5,7 @@ Ce projet a pour but d'analyser le profil des personnes militant pour le droit d
 ## Système d'information
 ### Phase exploratoire
 * [Problématique de la recherche](https://github.com/AliaBrah/militants_droit_femmes/wiki/Problématique-de-la-recherche)
-* Liste des militant.e.s pour le droit des femmes
+* [Listes des militant.e.s pour le droit des femmes](https://github.com/AliaBrah/militants_droit_femmes/wiki/Listes-des-militant.e.s-pour-le-droit-des-femmes)
 * [Catalogue des informations](https://github.com/AliaBrah/militants_droit_femmes/wiki/Catalogue-des-informations)
 
 ### Création de la base de données
