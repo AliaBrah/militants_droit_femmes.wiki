@@ -1,45 +1,45 @@
-Cette page a pour but d'expliquer et d'expliciter les différents objets et leurs relations qui sont représentés dans le [modèle conceptuel](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Essai_modele.drawio). Les objets sont ordonnés selon leur typologie, c'est à dire si ce sont des _persistent item_ ou des _temporal entity_. Ensuite les relations entre les objets sont explicitées.
+Cette page a pour but d'expliquer et d'expliciter les différents objets et leurs relations qui sont représentés dans le [modèle conceptuel](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Essai_modele.drawio). Les objets sont ordonnés selon leur typologie, c'est à dire si ce sont des _persistent item_ ou des _temporal entity_ (cette différence est exprimée par les couleurs utilisées sur le fichier du MCD: les _persistent item_ en vert et les  _temporal entity_ en rose). Ensuite, les relations entre les objets sont explicitées.
 # **Persistent item**
 ## Personne
 Les individus de l'espèce humaine.
 ### Propriétés
-Les propriétés de cet objet sont les suivantes: nom, prénom, statut matrimonial et le genre.
+Les propriétés de cet objet sont les suivantes: _nom, prénom, statut matrimonial et le genre_.
 ## Métier
 Une profession caractérisée par une spécificité exigeant un apprentissage, de l'expérience.
 ### Propriétés
-Les propriétés de cet objet sont les suivantes: nom, définition.
+Les propriétés de cet objet sont les suivantes: _nom, définition_.
 ## Organisation ou association politique
 Un groupe existant indépendamment de l'État, organisé pour poursuivre un but ou un intérêt commun de nature politique, auquel la majorité des membres ont adhéré librement.
 ### Propriétés
-Les propriétés de cet objet sont les suivantes: nom, année de création, thème, définition.
+Les propriétés de cet objet sont les suivantes: _nom, année de création, thème, définition_.
 ## Rôle
 La fonction remplie par quelqu'un dans une organisation ou association politique.
 ### Propriétés
-La propriété de cet objet est la suivante: nom.
+La propriété de cet objet est la suivante: _nom_.
 ## Pays
 Un territoire d'une nation délimité par des frontières et constituant une entité géographique 
 ### Propriétés
-Les propriétés de cet objet sont les suivantes: nom, continent, zone géographique.
+Les propriétés de cet objet sont les suivantes: _nom, continent, zone géographique_.
 ## Militantisme
-Agir, combattre pour ou contre quelqu'un, quelque chose.
+Agir, combattre pour ou contre quelqu'un, quelque chose. Dans le cas de cette recherche pour la cause féministe.
 ### Propriétés
-La propriété de cet objet est la suivante: thème.
+La propriété de cet objet est la suivante: _thème_.
 ## Type de militantisme
 Désigne le médium utilisé pour militer, exemple: journal, livre,...
 ### Propriétés
-La propriété de cet objet est la suivante: nom.
+La propriété de cet objet est la suivante: _nom_.
 ## Discipline
 Branche de la connaissance pouvant donner matière à un enseignement.
 ### Propriétés
-La propriété de cet objet est la suivante: nom.
+La propriété de cet objet est la suivante: _nom_.
 ## Établissement scolaire ou académique
 Institution où l'on peut suivre des formations et des enseignements.
 ### Propriétés
-La propriété de cet objet est la suivante: nom.
+La propriété de cet objet est la suivante: _nom_.
 ## Degré d'études
 Grade, conféré par un diplôme national de l'enseignement.
 ### Propriétés
-La propriété de cet objet est la suivante: nom.
+La propriété de cet objet est la suivante: _nom_.
 # **Temporal entity**
 Ces objets ont comme propriétés de marquer une relation dans le temps. Ils ont donc tous comme propriétés: année de début et/ou année de fin.
 ## Naissance
