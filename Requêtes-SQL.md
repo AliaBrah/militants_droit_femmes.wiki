@@ -50,22 +50,23 @@
     WHERE m.nom = 'Avocat.e' 
     ORDER BY p.nom;
 ## Niveau de formation des militantes pour le droits des femmes
-     SELECT p.nom , p.prénom , d.nom , d2.nom , e.nom, fp.date_debut, fp.date_fin, n.date as date_naissance, p2.nom  as pays_de_naissance 
-     FROM personne p 
-      JOIN formation_professionnelle fp
-       ON (p.pk_personne = fp.fk_personne) -- jointure table personne et table poursuite de la formation
-      JOIN degre d 
-       ON (d.pk_degre = fp.fk_degre) -- jointure table pousite formation et degré de formation
-      JOIN etablissement e 
-       ON (e.pk_etablissement = fp.fk_etablissement) -- jointure table poursuite formation et l'établissement de formation
-      JOIN discipline d2 
-       ON (d2.pk_discipline = fp.fk_discipline) -- jointure table pousuite formation et la discipline étudiée
-      JOIN naissance n
-	ON (p.pk_personne = n.fk_personne_enfant) -- jointure table personne et naissance
-      JOIN pays p2
-        ON (n.fk_pays_naissance_type = p2.pk_pays) -- jointure table pays à la table de la naissance
-      WHERE d.nom = 'Master'
-      ORDER BY p2.nom ;
+    SELECT p.nom , p.prénom , d.nom as degre , d2.nom as discipline, e.nom as etablissement, fp.date_debut, fp.date_fin, n.date as date_naissance, p2.nom  as pays_de_naissance 
+    FROM personne p 
+     JOIN formation_professionnelle fp
+      ON (p.pk_personne = fp.fk_personne) -- jointure table personne et table poursuite de la formation
+     JOIN degre d 
+      ON (d.pk_degre = fp.fk_degre) -- jointure table pousite formation et degré de formation
+     JOIN etablissement e 
+      ON (e.pk_etablissement = fp.fk_etablissement) -- jointure table poursuite formation et l'établissement de formation
+     JOIN discipline d2 
+      ON (d2.pk_discipline = fp.fk_discipline) -- jointure table pousuite formation et la discipline étudiée
+     JOIN naissance n
+      ON (p.pk_personne = n.fk_personne_enfant) -- jointure table personne et naissance
+     JOIN pays p2
+      ON (n.fk_pays_naissance_type = p2.pk_pays) -- jointure table pays à la table de la naissance
+    WHERE d.nom = 'Master'
+    ORDER BY p2.nom ;
+
 ### Créer la vue de la table précédente
     CREATE VIEW v_militante_avec_master as
     SELECT p.nom , p.prénom , d.nom as degre , d2.nom as discipline , e.nom as etablissement, fp.date_debut, fp.date_fin 
