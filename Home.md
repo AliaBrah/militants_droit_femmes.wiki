@@ -9,5 +9,6 @@ Ce projet a pour but d'analyser le profil des personnes militant pour le droit d
 * [Catalogue des informations](https://github.com/AliaBrah/militants_droit_femmes/wiki/Catalogue-des-informations)
 
 ### Création de la base de données
-
+* [Commentaires du Modèle conceptuel (MDC)](https://github.com/AliaBrah/militants_droit_femmes/wiki/Commentaires-du-Modèle-conceptuel-(MCD))
+* 
 Pour cela l'analyse va se baser sur une [liste en français de militants pour le droit des femmes](https://fr.wikipedia.org/wiki/Liste_de_personnes_militant_pour_le_droit_des_femmes) et [une en anglais](https://en.wikipedia.org/wiki/List_of_women%27s_rights_activists).
