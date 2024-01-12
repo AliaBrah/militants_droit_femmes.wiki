@@ -1,6 +1,6 @@
 # Le champ des militants pour le droit des femmes
-## But du projet:
-Ce projet a pour premier but de questionner la potentielle corrélation entre le niveau de formation et l'engagement pour le droit des femmes.
+## But du projet
+Ce projet a pour but d'analyser le profil des personnes militant pour le droit des femmes. Le but premier est de questionner l'existence d'une potentielle corrélation entre le niveau de formation et l'engagement pour le droit des femmes. Pour ce faire, un système d'informations est mis en place, afin d'expliciter au mieux le processus de la recherche.
 
 Autrement dit: existe-t-il un rapport entre le militantisme féministe et la formation ?
 
