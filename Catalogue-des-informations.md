@@ -46,6 +46,7 @@ Par "Activité militante", on entend: la participation d'une manière active à 
 Par "Parents", on entend: Les deux personnes qui ont engendré ou adopté un ou plusieurs enfants.
 * Nom mère
 * Nom père
+
 # Relations entre objets
 ## Relations qui se déroulent dans le temps
 * Personne fait cette Formation: _Nawal El Saadawi fait une formation en médecine_
