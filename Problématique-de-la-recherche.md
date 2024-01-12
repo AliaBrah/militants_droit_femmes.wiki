@@ -7,5 +7,7 @@ En partant de l'hypothèse d'une corrélation, des questionnements plus précis 
 # Questions auxquelles la recherche doit répondre
 De plus, les questions suivantes auront pour but de mettre en place une cartographie des profils des militants sur trois niveaux: niveau historique, niveau géographique et niveau de la discipline étudiée:
 * Existe-t-il une disparité de la corrélation entre formation et militantisme entre les siècles ?
+
 * Existe-t-il une disparité de la corrélation entre formation et militantisme par rapport aux pays et ou aux zones géographiques ?
+
 * Existe-t-il une corrélation entre la discipline étudiée, exercée et l'engagement pour le droit des femmes ?
