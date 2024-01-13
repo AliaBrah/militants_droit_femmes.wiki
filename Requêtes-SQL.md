@@ -1,28 +1,8 @@
-Cette page a pour but d'exposer les requêtes SQL posées à notre base de données qui sont pertinentes pour répondre aux interrogations de notre recherche. Toute requête peut être transformée en "vue", grâce à la commande mise avant le script SQL "CREAT VIEW ... as". 
-## Personnes membre d'une organisation entre 1900 et 1951
-    SELECT p2.nom, p2.prénom
-    FROM  membre m join personne p2  
-     ON (m.fk_personne = p2.pk_personne)
-    WHERE m.annee_debut BETWEEN 1900 and 1951
-    ORDER BY p2.nom ;
+Cette page a pour but d'exposer les requêtes SQL posées à notre base de données qui sont pertinentes pour répondre aux interrogations de notre recherche. Toute requête peut être transformée en "vue", grâce à la commande mise avant le script SQL "CREAT VIEW ... as". Les requêtes qui sont exposées ci-dessous ont toutes été transformée en vue et se trouvent dans la base de données. 
 
-### Sélectionner la table
-    SELECT *
-    FROM v_fondatrices_association;
-
-## Demande pour démontrer la profession du père des personnes militantes
-    SELECT p.prénom, p.nom, n.fk_personne_père , m.nom 
-    FROM personne p 
-	JOIN naissance n 
-	  ON (p.pk_personne = n.fk_personne_enfant) -- jointure table naissance et personne
-	 JOIN pousuite_m pm 
-	  ON (n.fk_personne_père = pm.fk_personne) -- jointure table naissance et métier du père
-	 JOIN metier m 
-	   ON (pm.fk_metier  = m.pk_metier) -- jointure poursuite métier avec le métier
-    WHERE m.nom = 'Avocat.e' 
-    ORDER BY p.nom;
-
-## Sélection de toutes personne ayant eu le grade du master. 
+# Requêtes pour répondre à la problématique principale
+## Sélection de toutes personne ayant eu le grade du master trié par pays de naissance
+   
     SELECT p.nom , p.prénom , d.nom as degre , d2.nom as discipline, e.nom as etablissement, fp.date_debut, fp.date_fin, n.date as date_naissance, p2.nom  as pays_de_naissance 
     FROM personne p 
      JOIN formation_professionnelle fp
@@ -40,8 +20,8 @@ Cette page a pour but d'exposer les requêtes SQL posées à notre base de donn�
     WHERE d.nom = 'Master'
     ORDER BY p2.nom ;
 
-## Personnes militant pour le droit des femmes qui sont fondatrices d'association et qui militent via celle-ci
-    -- personnes militant pour le droit des femmes qui sont fondatrices d'association et qui militent via leur organisation
+## Personnes militant pour le droit des femmes qui sont fondatrices d'association et qui militent via celle-ci, trié par l'année de création de l'organisation
+
     SELECT p2.nom, p2.prénom, o.nom as nom_organisation, o.annee_de_creation as fondation_organisation, tm.nom as medium_d_expression, p.nom as pays_de_naissance
     FROM  membre m 
      JOIN personne p2 -- table membre organisation et personne  
@@ -61,11 +41,27 @@ Cette page a pour but d'exposer les requêtes SQL posées à notre base de donn�
     WHERE m.fk_role = "1" AND a.fk_organisation NOTNULL -- conditions qui sont que le rôle doit être fondatrice et militantisme via l'organisation 
     ORDER BY o.annee_de_creation ;
 
-## médium par lequel les militantes s'expriment
-    SELECT p.nom , p.prénom , n.date, a.annee_debut, tm.nom, m.theme 
-    FROM personne p
+# Pour aller plus loin
+## Requête qui démontre qui a un père avocat dans les militant.e.s, trié par nom
+    SELECT p.prénom, p.nom, m.nom as nom_metier_pere
+    FROM personne p 
+	JOIN naissance n 
+	  ON (p.pk_personne = n.fk_personne_enfant) -- jointure table naissance et personne
+	 JOIN pousuite_m pm 
+	  ON (n.fk_personne_père = pm.fk_personne) -- jointure table naissance et métier du père
+	 JOIN metier m 
+	   ON (pm.fk_metier  = m.pk_metier) -- jointure poursuite métier avec le métier
+    WHERE m.nom = 'Avocat.e' 
+    ORDER BY p.nom;
+
+## Personnes qui militent grâce à la production écrite, trié par pays
+
+    SELECT p.nom , p.prénom , n.date as date_naissance, p2.nom as pays_naissance, a.annee_debut as premiere_annee_publication, tm.nom as medium, m.theme
+    FROM personne p 
 	JOIN naissance n 
 		ON (p.pk_personne = n.fk_personne_enfant) -- jointure personne et naissance
+	JOIN pays p2 
+		ON (p2.pk_pays = n.fk_pays_naissance_type) -- jointure naissance et pays
 	JOIN activite a 
 		ON (p.pk_personne = a.fk_personne) -- jointure entre activité militante et personne
 	JOIN militantisme m 
@@ -73,5 +69,5 @@ Cette page a pour but d'exposer les requêtes SQL posées à notre base de donn�
 	JOIN type_militantisme tm 
 		ON (tm.pk_type_militantisme = m.fk_type_militantisme) -- jointure table militantisme et type de militantisme
     WHERE (tm.nom = 'Journal') OR (tm.nom = 'Livre')
-    ORDER BY a.annee_debut;
+    ORDER BY p2.nom ;
 	
