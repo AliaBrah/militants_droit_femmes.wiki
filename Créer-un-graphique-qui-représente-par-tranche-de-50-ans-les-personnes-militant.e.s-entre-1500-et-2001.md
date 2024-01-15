@@ -2,8 +2,10 @@ Cette page a pour but d'utiliser et d'ordonner les données que l'on a exporté 
 
 # Requête SQL pour déterminer l'année de naissance la plus ancienne et la plus contemporaine de la liste de militant.e.s
 Cette requête concerne la table "sparql_militante_date" importée depuis DBPedia
+
     SELECT MIN(birthYear) min_annee, MAX(birthYear) as max_annee  
     FROM sparql_militante_date smd  ;
+
 Cette requête donne l'année 1504 et 2001.
 # Création d'une table temporaire séparant la période entre 1504 à 2001 par tranche de 50 ans
     WITH RECURSIVE
