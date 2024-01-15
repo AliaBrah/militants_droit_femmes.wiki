@@ -29,3 +29,9 @@ Cette requête donne l'année 1504 et 2001.
     UPDATE sparql_militante_date SET periode = begin_a
     FROM tw1
     WHERE birthYear BETWEEN tw1.begin_a AND tw1.end_a;
+Grâce à cette requête, nous avons inséré dans la table "sparql_militante_date" une colonne qui indique dans quelle tranche de 50 ans, dans quelle "période" se situe chaque personnes.
+# Requête pour démontrer combien de personnes sont nées pour chaque période de 50 ans entre 1501 et 2001
+    SELECT periode, count(*) as eff 
+    FROM sparql_militante_date smd 
+    GROUP BY periode 
+    ORDER BY periode;
