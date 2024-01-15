@@ -1,17 +1,12 @@
-# Demande de base pour trouver tous les triplets où cet URI est le sujet
+# Première requête SPARQL pour déterminer la population et les propriétés, qui peuvent être intéressantes pour notre recherche
+##Demande de base pour trouver tous les triplets où cet URI est le sujet
     select ?p ?o
      where {
       <http://dbpedia.org/resource/List_of_women's_rights_activists> ?p ?o
     }
 Suite à cette demande, nous allons étendre la catégorie, en unissant les personnes militants pour le droit des femmes et les personnes catégorisées comme féministes, car elles apparaissent comme "ressources" dans les triplets liés à l'URI de la liste des militants pour le droit des femmes.
-## Demande pour trouver les propriétés liées à cette liste
-    select ?p (count(*) AS ?effectif)
-     where {
-      <http://dbpedia.org/resource/List_of_women's_rights_activists> ?p ?o
-    }
-    GROUP BY ?p
-    ORDER BY DESC (?effectif)
-### Demande pour trouver les propriétés et la population
+
+## Demande pour trouver les propriétés et la population et combien de personnes sont liées à la propriété
     PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbp: <http://dbpedia.org/property/>
     SELECT ?p1 (COUNT(*) as ?eff)
@@ -30,6 +25,10 @@ Suite à cette demande, nous allons étendre la catégorie, en unissant les pers
     }
     GROUP BY ?p1
     ORDER BY DESC(?eff)
+Plusieurs propriétés liées aux militant.e.s pour le doit des femmes nous intéressent: la date de naissance "birthDate", "birthYear", "academicDiscipline" et "almaMater", c'est-à-dire l'université où se sont formés ces personnes.
+
+# Exportation des données sur DBpedia en TSV grâce à une requête SPARQL
+## Exemple: les militant.e.s pour le droit des femmes et leur année de naissance   
 
 # Demande pour trouver le nombre de personnes qui compose la population
     PREFIX dbr: <http://dbpedia.org/resource/>
