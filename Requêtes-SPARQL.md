@@ -39,17 +39,18 @@ Plusieurs propriétés liées aux militant.e.s pour le doit des femmes nous int�
     SELECT DISTINCT ?o1 ?birthDate ?birthYear
     WHERE { 
     {
-         {<http://dbpedia.org/resource/List_of_women's_rights_activists> ?p ?o1.}
-      UNION
-          {dbr:List_of_feminists ?p ?o1.}
-      UNION
-          {?o1 ?p dbr:feminist.}
-
-    }
-    ?o1 a dbo:Person;
-      dbp:birthDate | dbo:birthDate ?birthDate.
-    BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
-          }
+     {<http://dbpedia.org/resource/List_of_women's_rights_activists> ?p ?o1.}
+     UNION
+     {dbr:List_of_feminists ?p ?o1.}
+     UNION
+     {?o1 ?p dbr:feminist.}
+     UNION 
+     {?o1 ?p dbr:Feminism.}
+     }
+     ?o1 a dbo:Person;
+     dbp:birthDate | dbo:birthDate ?birthDate.
+     BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+     }
     }
 Cette requête donne un résultat de 730 personnes.
 ## Demande pour trouver la liste des noms
