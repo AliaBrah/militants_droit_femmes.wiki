@@ -79,7 +79,7 @@ Cette requête donne un résultat de 2120 personnes.
       }
     ORDER BY ?birthYear
     }
-De cette requête, nous avons produit un [fichier TSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/sparql_militante_date.tsv). De plus, ce fichier a été importé dans un doublon de notre base de données "militant_import". La table s'intitule "sparql_militante_date".
+De cette requête, nous avons produit un [fichier TSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/sparql_militante_date.tsv). De plus, ce fichier a été importé dans un doublon de notre base de données [militant_import](https://github.com/AliaBrah/militants_droit_femmes/blob/main/bases%20de%20données/militant_import.db). La table s'intitule "sparql_militante_date".
 
 
 
