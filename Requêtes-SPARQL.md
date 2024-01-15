@@ -81,7 +81,35 @@ Cette requête donne un résultat de 2120 personnes.
     }
 De cette requête, nous avons produit un [fichier TSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Fichier%20TSV%20et%20CSV/sparql_militante_date.tsv). De plus, ce fichier a été importé dans un doublon de notre base de données [militant_import](https://github.com/AliaBrah/militants_droit_femmes/blob/main/bases%20de%20données/militant_import.db). La table s'intitule "sparql_militante_date" (cette table a été un peu modifiée à cause de la suite du processus pour [créer un graphique](https://github.com/AliaBrah/militants_droit_femmes/wiki/Créer-un-graphique-qui-représente-par-tranche-de-50-ans-les-personnes-militant.e.s-entre-1500-et-2001) avec celle-ci. 
 
-
+# Autres requêtes intéressantes
+## Requête qui indique la date de naissance de la personne militante et l'université où elle a étudié
+    PREFIX dbr: <http://dbpedia.org/resource/>
+    PREFIX dbp: <http://dbpedia.org/property/>
+    PREFIX dbo: <http://dbpedia.org/ontology/>
+    SELECT DISTINCT ?o1  (str(?label) as ?name) ?birthYear
+    WHERE {
+    SELECT DISTINCT ?o1 ?birthDate ?birthYear ?label
+    WHERE { 
+     {
+     {<http://dbpedia.org/resource/List_of_women's_rights_activists> ?p ?o1.}
+     UNION
+     {dbr:List_of_feminists ?p ?o1.}
+     UNION
+     {?o1 ?p dbr:feminist.}
+     UNION
+     {?o1 ?p dbr:Feminism.}
+    }
+     ?o1 a dbo:Person;
+     dbp:birthDate | dbo:birthDate ?birthDate;
+     dbp:almaMater | dbo:almaMater ?target.
+     ?target rdfs:label ?label.
+     BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+     FILTER ( (?birthYear >= 1500
+            && ?birthYear < 2005 )
+            && LANG(?label) = 'en') 
+     }
+    ORDER BY ?birthYear
+    }
 
 ## Demande pour trouver la liste des noms
     PREFIX dbr: <http://dbpedia.org/resource/>
@@ -261,7 +289,8 @@ ORDER BY ?birthYear
 }
 
 
-## selection personne date de naissance et université ou elle a étudié
+# Autres requêtes intéressantes
+## Requête qui indique la date de naissance de la personne militante et l'université où elle a étudié
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbp: <http://dbpedia.org/property/>
 PREFIX dbo: <http://dbpedia.org/ontology/>
