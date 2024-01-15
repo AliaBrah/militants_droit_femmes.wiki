@@ -1,10 +1,11 @@
 Cette page a pour but d'utiliser et d'ordonner les données que l'on a exporté depuis DBPedia grâce aux [requêtes SPARQL](https://github.com/AliaBrah/militants_droit_femmes/wiki/Requêtes-SQL). C'est à dire que nous allons organiser grâce à des requêtes SQL notre liste de personnes militant pour le droit des femmes et leur année de naissance, afin de créer un graphique du nombre de personne nées entre 1500 et 2001 par tranche de 50 ans.
 
-# Requête SQL pour déterminer l'année de naissance la plus ancienne et la plus contemporaine de la liste de militant.e.s sur la table "sparql_militante_date" importée depuis DBPedia
+# Requête SQL pour déterminer l'année de naissance la plus ancienne et la plus contemporaine de la liste de militant.e.s
+Cette requête concerne la table "sparql_militante_date" importée depuis DBPedia
     SELECT MIN(birthYear) min_annee, MAX(birthYear) as max_annee  
     FROM sparql_militante_date smd  ;
 Cette requête donne l'année 1504 et 2001.
-# Création d'une table temporaire séparant la période qui sépare 1504 à 2001 par tranche de 50 ans
+# Création d'une table temporaire séparant la période entre 1504 à 2001 par tranche de 50 ans
     WITH RECURSIVE
     cnt(x) AS (
      SELECT 1501
@@ -16,7 +17,7 @@ Cette requête donne l'année 1504 et 2001.
      )
     SELECT * 
     FROM tw1;
-# Liaison de la table temporaire tw1 avec la table des militant.e.s pour le droit des femmes importée de DBPedia "sparql_militante_date"
+# Liaison de la table temporaire tw1 avec la table des militant.e.s importée de DBPedia "sparql_militante_date"
     WITH RECURSIVE
     cnt(x) AS (
      SELECT 1501
