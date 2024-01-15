@@ -79,7 +79,7 @@ Cette requête donne un résultat de 2120 personnes.
       }
     ORDER BY ?birthYear
     }
-De cette requête, nous avons produit un [fichier TSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Fichier%20TSV%20et%20CSV/sparql_militante_date.tsv). De plus, ce fichier a été importé dans un doublon de notre base de données [militant_import](https://github.com/AliaBrah/militants_droit_femmes/blob/main/bases%20de%20données/militant_import.db). La table s'intitule "sparql_militante_date".
+De cette requête, nous avons produit un [fichier TSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Fichier%20TSV%20et%20CSV/sparql_militante_date.tsv). De plus, ce fichier a été importé dans un doublon de notre base de données [militant_import](https://github.com/AliaBrah/militants_droit_femmes/blob/main/bases%20de%20données/militant_import.db). La table s'intitule "sparql_militante_date" (cette table a été un peu modifiée à cause de la suite du processus pour [créer un graphique](https://github.com/AliaBrah/militants_droit_femmes/wiki/Créer-un-graphique-qui-représente-par-tranche-de-50-ans-les-personnes-militant.e.s-entre-1500-et-2001) avec celle-ci. 
 
 
 
