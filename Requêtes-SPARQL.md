@@ -30,7 +30,7 @@ Plusieurs propriétés liées aux militant.e.s pour le doit des femmes nous int�
 # Exportation des données sur DBpedia en TSV grâce à une requête SPARQL
 ## Exemple: les militant.e.s pour le droit des femmes et leur année de naissance   
 
-# Demande pour trouver le nombre de personnes qui compose la population
+### Demande pour trouver le nombre de personnes qui compose la population
     PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbp: <http://dbpedia.org/property/>
     PREFIX dbo: <http://dbpedia.org/ontology/>
@@ -52,7 +52,7 @@ Plusieurs propriétés liées aux militant.e.s pour le doit des femmes nous int�
      BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
      }
     }
-Cette requête donne un résultat de 730 personnes.
+Cette requête donne un résultat de 2120 personnes.
 ## Demande pour trouver la liste des noms
     PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbp: <http://dbpedia.org/property/>
