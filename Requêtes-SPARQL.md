@@ -3,6 +3,7 @@
      where {
       <http://dbpedia.org/resource/List_of_women's_rights_activists> ?p ?o
     }
+Suite à cette demande, nous allons étendre la catégorie, en unissant les personnes militants pour le droit des femmes et les personnes catégorisées comme féministes, car elles apparaissent comme "ressources" dans les triplets liés à l'URI de la liste des militants pour le droit des femmes.
 ## Demande pour trouver les propriétés liées à cette liste
     select ?p (count(*) AS ?effectif)
      where {
