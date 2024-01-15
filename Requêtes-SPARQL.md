@@ -30,7 +30,7 @@ Plusieurs propriétés liées aux militant.e.s pour le doit des femmes nous int�
 # Exportation des données sur DBpedia en TSV grâce à une requête SPARQL
 ## Exemple: les militant.e.s pour le droit des femmes et leur année de naissance   
 
-### Demande pour trouver le nombre de personnes qui compose la population
+### Requête pour trouver le nombre de personnes qui compose la population
     PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbp: <http://dbpedia.org/property/>
     PREFIX dbo: <http://dbpedia.org/ontology/>
@@ -53,6 +53,38 @@ Plusieurs propriétés liées aux militant.e.s pour le doit des femmes nous int�
      }
     }
 Cette requête donne un résultat de 2120 personnes.
+
+### Requête pour établir une liste avec le nom et prénom des militant.e.s et leur année de naissance qui est exportable en TSV et ensuite utilisable dans la base de données
+PREFIX dbr: <http://dbpedia.org/resource/>
+    PREFIX dbp: <http://dbpedia.org/property/>
+    PREFIX dbo: <http://dbpedia.org/ontology/>
+    SELECT DISTINCT ?o1  (str(?label) as ?name) ?birthYear
+    WHERE {
+    SELECT DISTINCT ?o1 ?birthDate ?birthYear ?label
+    WHERE { 
+    {
+     {<http://dbpedia.org/resource/List_of_women's_rights_activists> ?p ?o1.}
+    UNION
+      {dbr:List_of_feminists ?p ?o1.}
+    UNION
+      {?o1 ?p dbr:feminist.}
+    UNION
+     {?o1 ?p dbr:Feminism.}
+    }
+    ?o1 a dbo:Person;
+     dbp:birthDate | dbo:birthDate ?birthDate;
+    rdfs:label ?label.
+    BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+    FILTER ( (?birthYear >= 1500
+                && ?birthYear < 2005 )
+                && LANG(?label) = 'en') 
+      }
+    ORDER BY ?birthYear
+    }
+
+
+
+
 ## Demande pour trouver la liste des noms
     PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbp: <http://dbpedia.org/property/>
