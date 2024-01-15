@@ -15,3 +15,4 @@ Ce projet a pour but d'analyser le profil des personnes militant pour le droit d
 ### Récupération de données et analyse de la base de données
 * [Requêtes SQL](https://github.com/AliaBrah/militants_droit_femmes/wiki/Requêtes-SQL)
 * [Requêtes SPARQL](https://github.com/AliaBrah/militants_droit_femmes/wiki/Requêtes-SPARQL)
+* [Créer un graphique](https://github.com/AliaBrah/militants_droit_femmes/wiki/Créer-un-graphique-qui-représente-par-tranche-de-50-ans-les-personnes-militant.e.s-entre-1500-et-2001)
