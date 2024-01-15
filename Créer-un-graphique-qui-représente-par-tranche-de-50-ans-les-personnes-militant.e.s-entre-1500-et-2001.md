@@ -16,3 +16,16 @@ Cette requête donne l'année 1504 et 2001.
      )
     SELECT * 
     FROM tw1;
+# Liaison de la table temporaire tw1 avec la table des militant.e.s pour le droit des femmes importée de DBPedia "sparql_militante_date"
+    WITH RECURSIVE
+    cnt(x) AS (
+     SELECT 1501
+     UNION ALL
+     SELECT x+50 FROM cnt
+     WHERE x < 2001
+     ), tw1 AS (
+     SELECT x as begin_a, x+49 as end_a FROM cnt
+     )
+    UPDATE sparql_militante_date SET periode = begin_a
+    FROM tw1
+    WHERE birthYear BETWEEN tw1.begin_a AND tw1.end_a;
