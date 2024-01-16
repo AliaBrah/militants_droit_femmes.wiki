@@ -110,6 +110,25 @@ De cette requête, nous avons produit un [fichier TSV](https://github.com/AliaBr
      }
     ORDER BY ?birthYear
     }
+Nous avons exporter cette requête SPARQL en TSV, pour ensuite l'importer dans notre base de donnée "militant_import"
+### pistes de requêtes **SQL** sur cette table
+Pour démontrer que cette table peut être intéressante pour notre recherche, nous proposons le début d'une piste de requête SQL. C'est-à-dire que nous allons commencer par rechercher combien d'universités ont formé des militant.e.s pour le droit des femmes:
+
+    SELECT COUNT (DISTINCT name) 
+    FROM sparql_universite_date sud;
+
+Grâce à cette requête l'on sait qu'il y a 479 universités différentes dans la table que nous avons importé grâce à la requête SQL ci-dessus.
+
+
+Suite à cette requête nous voulons savoir combien de personnes ont été formée par chaque université:
+
+    SELECT name as Universite, COUNT(*) as Effectif 
+    FROM sparql_universite_date sud
+    GROUP BY name
+    ORDER BY name ;
+
+Grâce à cette requête SQL l'on sait combien de personne ont été formée dans chaque université. Cela dans le but de pouvoir savoir quelles universités ont formé le plus de personnes militant pour le droit des femmes. Une "vue" de cette table a été crée dans la base de donnée militant_import.
+
 
 ## Demande pour trouver la liste des noms
     PREFIX dbr: <http://dbpedia.org/resource/>
