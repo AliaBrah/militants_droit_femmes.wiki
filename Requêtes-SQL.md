@@ -1,4 +1,4 @@
-Cette page a pour but d'exposer les requêtes SQL posées à notre base de données qui sont pertinentes pour répondre aux interrogations de notre recherche. Toute requête peut être transformée en "vue", grâce à la commande mise avant le script SQL "CREAT VIEW ... as". Les requêtes qui sont exposées ci-dessous ont toutes été transformée en vue et se trouvent dans la base de données. 
+Cette page a pour but d'exposer les requêtes SQL posées à notre base de données qui sont pertinentes pour répondre aux interrogations de notre recherche. Toute requête peut être transformée en "vue", grâce à la commande mise avant le script SQL "CREAT VIEW ... as". Les requêtes qui sont exposées ci-dessous ont toutes été transformée en vue et se trouvent dans [la base de données](https://github.com/AliaBrah/militants_droit_femmes/blob/main/bases%20de%20données/militant.db). 
 
 # Requêtes pour répondre à la problématique principale
 ## Sélection de toutes personne ayant eu le grade du master trié par pays de naissance
