@@ -27,7 +27,7 @@ Suite à cette demande, nous allons étendre la catégorie, en unissant les pers
     ORDER BY DESC(?eff)
 Plusieurs propriétés liées aux militant.e.s pour le doit des femmes nous intéressent: la date de naissance "birthDate", "birthYear", "academicDiscipline" et "almaMater", c'est-à-dire l'université où se sont formés ces personnes.
 
-# Exportation des données sur DBpedia en TSV grâce à une requête SPARQL
+# Exportation des données sur DBPedia en TSV grâce à une requête SPARQL
 ## Exemple: les militant.e.s pour le droit des femmes et leur année de naissance   
 ### Requête pour trouver le nombre de personnes qui compose la population
     PREFIX dbr: <http://dbpedia.org/resource/>
