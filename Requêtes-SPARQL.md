@@ -110,7 +110,7 @@ De cette requête, nous avons produit un [fichier TSV](https://github.com/AliaBr
      }
     ORDER BY ?birthYear
     }
-Nous avons exporter cette requête SPARQL en TSV, pour ensuite l'importer dans notre base de donnée "militant_import"
+Nous avons exporter cette requête SPARQL en [fichier TSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Fichier%20TSV%20et%20CSV/sparql_universite_date.tsv), pour ensuite l'importer dans notre base de donnée "militant_import"
 ### pistes de requêtes **SQL** sur cette table
 Pour démontrer que cette table peut être intéressante pour notre recherche, nous proposons le début d'une piste de requête SQL. C'est-à-dire que nous allons commencer par rechercher combien d'universités ont formé des militant.e.s pour le droit des femmes:
 
