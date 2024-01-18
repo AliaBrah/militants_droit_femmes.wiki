@@ -1,5 +1,5 @@
 # Conceptualisation des relations selon le modèle conceptuel
-Cette page a pour but de conceptualiser explicitement la [base de données](https://github.com/AliaBrah/militants_droit_femmes/blob/main/militant.db)que nous avons créé. Chaque puce indique une table dans la base de données et les relations qu'il y a entre les tables. Cette conceptualisation est ordonnée selon l'ordre alphabétique.
+Cette page a pour but de conceptualiser explicitement la [base de données](https://github.com/AliaBrah/militants_droit_femmes/blob/main/bases%20de%20données/militant.db) que nous avons créé. Chaque puce indique une table dans la base de données et les relations qu'il y a entre les tables. Cette conceptualisation est ordonnée selon l'ordre alphabétique.
 * activite (_pk_activite_, annee_debut, **fk_personne**, **fk_militansisme**, **fk_organisation**)
 * degre (_pk_degre_, nom)
 * discipline (_pk_discipline_, nom)
