@@ -22,6 +22,7 @@ Par "Formation Professionnelle", on entend: le processus par lequel, on apprend 
 * Nom de l'établissement
 * Discipline
 * Degré
+
 Cet objet n'est pas un objet immuable. En effet, suite à l'évolution de notre conceptualisation des informations, la formation professionnelle est en fait une relation temporelle. C'est-à-dire qu'elle se passe à un moment précis dans le temps.
 ### Organisation ou association politique
 Par "Organisation ou association politique", on entend: un groupe existant indépendamment de l'État, organisé pour poursuivre un but ou un intérêt commun de nature politique, auquel la majorité des membres ont adhéré librement.
@@ -41,6 +42,7 @@ Par "Métier", on entend: une profession caractérisée par une spécificité ex
 Par "Activité militante", on entend: la participation d'une manière active à une lutte pour une cause.
 * Thème
 * Manière dont l'activité militante est exprimée
+
 L'activité militante a été difficile à conceptualiser. C'est-à-dire que nous avons dû la décomposer en plusieurs objet pour pouvoir la rendre explicite dans le MDC et la base de données.
 # Relations entre objets
 ## Relations qui se déroulent dans le temps
