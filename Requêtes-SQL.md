@@ -19,7 +19,7 @@ Cette page a pour but d'exposer les requêtes SQL posées à notre base de donn�
       ON (n.fk_pays_naissance_type = p2.pk_pays) -- jointure table pays à la table de la naissance
     WHERE d.nom = 'Master'
     ORDER BY p2.nom ;
-Cette requête a été exportée en [fichier CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Fichier%20TSV%20et%20CSV/v_militantes_avec_master_.csv).
+Cette requête a été exportée en [fichier CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Fichier%20TSV%20et%20CSV/v_militantes_avec_master.csv).
 ## Personnes militant pour le droit des femmes qui sont fondatrices d'association et qui militent via celle-ci, trié par l'année de création de l'organisation
 
     SELECT p2.nom, p2.prénom, o.nom as nom_organisation, o.annee_de_creation as fondation_organisation, tm.nom as medium_d_expression, p.nom as pays_de_naissance
