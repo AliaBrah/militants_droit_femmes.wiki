@@ -1,7 +1,7 @@
 # Catalogue des informations
 Ce catalogue contient une liste des classes d'objets, ainsi que leurs propriétés et leurs relations. Cette partie a comme but d'expliquer la manière dont nous avons décomposé les informations sur les militant.e.s, afin de pouvoir par la suite construire un Modèle conceptuel (MDC).
 
-Pour avoir un premier échantillons des individus ou instances, il faut se référer aux exemples que contient [ce fichier](https://github.com/AliaBrah/militants_droit_femmes/blob/main/militants_droit_femmes.xlsx). Ce dernier n'est pas exhaustif et il ne représente que le début de nos réflexions. Pour accéder au projet finit, il faut se référer à la page des [commentaires sur le MDC](https://github.com/AliaBrah/militants_droit_femmes/wiki/Commentaires-du-Modèle-conceptuel-(MCD)).
+Pour avoir un premier échantillons des individus ou instances, il faut se référer aux exemples que contient [ce fichier](https://github.com/AliaBrah/militants_droit_femmes/blob/main/militants_droit_femmes.xlsx). Ce dernier n'est pas exhaustif et il ne représente que le début de nos réflexions. Pour accéder au projet fini, il faut se référer à la page des [commentaires sur le MDC](https://github.com/AliaBrah/militants_droit_femmes/wiki/Commentaires-du-Modèle-conceptuel-(MCD)).
 
 Dans ce fichier:
 * Chaque table correspond à une classe (Personne, Formation, Organisation politique,...)
