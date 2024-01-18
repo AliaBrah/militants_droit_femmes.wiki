@@ -127,4 +127,4 @@ Suite à cette requête nous voulons savoir combien de personnes ont été form�
     GROUP BY name
     ORDER BY name ;
 
-Grâce à cette requête SQL l'on sait combien de personne ont été formée dans chaque université. Cela dans le but de pouvoir savoir quelles universités ont formé le plus de personnes militant pour le droit des femmes. Une "vue" de cette table a été crée dans la base de donnée [militant_import](https://github.com/AliaBrah/militants_droit_femmes/blob/main/bases%20de%20données/militant_import.db).
+Grâce à cette requête SQL l'on sait combien de personne ont été formée dans chaque université. Cela dans le but de pouvoir savoir quelles universités ont formé le plus de personnes militant pour le droit des femmes. Une "vue" de cette table a été crée dans la base de donnée [militant_import](https://github.com/AliaBrah/militants_droit_femmes/blob/main/bases%20de%20données/militant_import.db). Nous l'avons ensuite exportée en [fichier CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Fichier%20TSV%20et%20CSV/v_sparql_universite_eff_.csv).
