@@ -38,4 +38,4 @@ Grâce à cette requête, nous avons inséré dans la table "sparql_militante_da
     FROM sparql_militante_date smd 
     GROUP BY periode 
     ORDER BY periode;
-Grâce à cette requête nous avons crée une table qui donne le nombre de personnes nées par période de 50 ans. De cette table que nous avons exporté en CSV, nous en avons fait un graphique pour montrer les périodes lors desquelles il y a le plus de militant.e.s pour le droit des femmes qui sont né.e.s. Le document est accessible depuis [ce lien](https://github.com/AliaBrah/militants_droit_femmes/blob/main/graphique_militant_par_periode_50ans.pdf).
+Grâce à cette requête nous avons crée une table qui donne le nombre de personnes nées par période de 50 ans. De cette table que nous avons exporté en CSV, nous en avons fait un graphique pour montrer les périodes lors desquelles il y a le plus de militant.e.s pour le droit des femmes qui sont né.e.s. Le document est accessible depuis [ce lien](https://github.com/AliaBrah/militants_droit_femmes/blob/main/graphique/graphique_militant_par_periode_50ans.pdf).
