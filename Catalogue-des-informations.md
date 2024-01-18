@@ -8,7 +8,7 @@ Dans ce fichier:
 * Les lignes des tables correspondent aux individus
 * Les colonnes des tables correspondent aux propriétés des classes
 ## Objets
-Dans le but de déterminer si un type de formation est corrélé avec le militantisme féministe, les objets ci-dessous et leurs propriétés ont été déterminé, afin de les mettre par la suite en relation. Cette partie a pour but de faire une esquisse des classes d'objets qui peuvent être considéré comme immuable dans le temps pour notre analyse.
+Dans le but de déterminer si un type de formation est corrélé avec le militantisme féministe, les objets ci-dessous et leurs propriétés ont été déterminés, afin de les mettre par la suite en relation. Cette partie a pour but de faire une esquisse des classes d'objets qui peuvent être considéré comme immuable dans le temps pour notre analyse.
 ### Personne
 Par "Personne", on entend: les individus de l'espèce humaine.
 * Nom
@@ -22,6 +22,7 @@ Par "Formation Professionnelle", on entend: le processus par lequel, on apprend 
 * Nom de l'établissement
 * Discipline
 * Degré
+Cet objet n'est pas un objet immuable. En effet, suite à l'évolution de notre conceptualisation des informations, la formation professionnelle est en fait une relation temporelle. C'est-à-dire qu'elle se passe à un moment précis dans le temps.
 ### Organisation ou association politique
 Par "Organisation ou association politique", on entend: un groupe existant indépendamment de l'État, organisé pour poursuivre un but ou un intérêt commun de nature politique, auquel la majorité des membres ont adhéré librement.
 * Nom
@@ -40,7 +41,7 @@ Par "Métier", on entend: une profession caractérisée par une spécificité ex
 Par "Activité militante", on entend: la participation d'une manière active à une lutte pour une cause.
 * Thème
 * Manière dont l'activité militante est exprimée
-
+L'activité militante a été difficile à conceptualiser. C'est-à-dire que nous avons dû la décomposer en plusieurs objet pour pouvoir la rendre explicite dans le MDC et la base de données.
 # Relations entre objets
 ## Relations qui se déroulent dans le temps
 * Personne fait cette Formation: _Nawal El Saadawi fait une formation en médecine_
@@ -53,5 +54,5 @@ Par "Activité militante", on entend: la participation d'une manière active à 
 * Personne a fait cette Formation et exerce ce Métier participe à cette Activité militante via cette Organisation ou association politique: _Jacqueline Berenstein-Wavre a une formation universitaire en sciences sociales et exerce le métier d'enseignante et milite pour le suffrage féminin via le Parti socialiste suisse_
 
 ## Relations durables
-* Personne est née dans Pays: _Idola Saint-Jean est née au Canada_
-* Personne est née à Date: _Simone de Beauvoir est née le 9 janvier 1908_
+* Personne est née dans ce Pays: _Idola Saint-Jean est née au Canada_
+* Personne est née à cette Date: _Simone de Beauvoir est née le 9 janvier 1908_
