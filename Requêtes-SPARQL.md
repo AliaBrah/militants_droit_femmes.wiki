@@ -110,9 +110,9 @@ De cette requête, nous avons produit un [fichier TSV](https://github.com/AliaBr
      }
     ORDER BY ?birthYear
     }
-Nous avons exporter cette requête SPARQL en [fichier TSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Fichier%20TSV%20et%20CSV/sparql_universite_date.tsv), pour ensuite l'importer dans notre base de donnée "[militant_import](https://github.com/AliaBrah/militants_droit_femmes/blob/main/bases%20de%20données/militant_import.db)"
+Nous avons exporter cette requête SPARQL en [fichier TSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/Fichier%20TSV%20et%20CSV/sparql_universite_date.tsv), pour ensuite l'importer dans notre base de donnée [militant_import](https://github.com/AliaBrah/militants_droit_femmes/blob/main/bases%20de%20données/militant_import.db)"
 ### pistes de requêtes **SQL** sur cette table
-Pour démontrer que cette table peut être intéressante pour notre recherche, nous proposons le début d'une piste de requête SQL. C'est-à-dire que nous allons commencer par rechercher combien d'universités ont formé des militant.e.s pour le droit des femmes:
+Pour démontrer que cette table peut être intéressante pour notre recherche, nous proposons le début d'une piste de requête **SQL**. C'est-à-dire que nous allons commencer par rechercher combien d'universités ont formé des militant.e.s pour le droit des femmes:
 
     SELECT COUNT (DISTINCT name) 
     FROM sparql_universite_date sud;
@@ -127,4 +127,4 @@ Suite à cette requête nous voulons savoir combien de personnes ont été form�
     GROUP BY name
     ORDER BY name ;
 
-Grâce à cette requête SQL l'on sait combien de personne ont été formée dans chaque université. Cela dans le but de pouvoir savoir quelles universités ont formé le plus de personnes militant pour le droit des femmes. Une "vue" de cette table a été crée dans la base de donnée militant_import.
+Grâce à cette requête SQL l'on sait combien de personne ont été formée dans chaque université. Cela dans le but de pouvoir savoir quelles universités ont formé le plus de personnes militant pour le droit des femmes. Une "vue" de cette table a été crée dans la base de donnée [militant_import](https://github.com/AliaBrah/militants_droit_femmes/blob/main/bases%20de%20données/militant_import.db).
