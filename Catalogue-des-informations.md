@@ -8,7 +8,7 @@ Dans ce fichier:
 * Les lignes des tables correspondent aux individus
 * Les colonnes des tables correspondent aux propriétés des classes
 ## Objets
-Dans le but de déterminer si un type de formation est corrélé avec le militantisme féministe, les objets ci-dessous et leurs propriétés ont été déterminés, afin de les mettre par la suite en relation. Cette partie a pour but de faire une esquisse des classes d'objets qui peuvent être considéré comme immuable dans le temps pour notre analyse.
+Dans le but de déterminer si un type de formation est corrélé avec le militantisme féministe, les objets ci-dessous et leurs propriétés ont été déterminés, afin de les mettre par la suite en relation. Cette partie a pour but de faire une esquisse des classes d'objets qui peuvent être considérées comme immuables dans le temps pour notre analyse.
 ### Personne
 Par "Personne", on entend: les individus de l'espèce humaine.
 * Nom
