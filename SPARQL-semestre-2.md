@@ -1,3 +1,4 @@
+Note : **je n'arrive toujours pas à avoir plus de trois colonnes**
 # Requête pour trouver le nombre de personnes qui compose la population
     PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbp: <http://dbpedia.org/property/>
