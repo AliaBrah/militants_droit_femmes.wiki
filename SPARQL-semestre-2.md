@@ -26,7 +26,7 @@ L'effectif est de 1898 individus
     PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbp: <http://dbpedia.org/property/>
     PREFIX dbo: <http://dbpedia.org/ontology/>
-    SELECT DISTINCT ?o1  (str(?label) as ?name) ?birthYear
+    SELECT DISTINCT ?o1  (str(?label) as ?birthPlace) ?birthYear
     WHERE {
     SELECT DISTINCT ?o1 ?birthDate ?birthYear ?label
     WHERE { 
