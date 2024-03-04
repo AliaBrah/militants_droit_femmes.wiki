@@ -46,5 +46,5 @@ L'effectif est de 1898 individus
     BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
     FILTER(( ?birthYear > 1815) && LANG(?label) = 'en')
     }
-   ORDER BY ?birthYear
-   }
+    ORDER BY ?birthYear
+    }
