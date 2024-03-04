@@ -49,7 +49,7 @@ L'effectif est de 1898 individus
     ORDER BY ?birthYear
     }
 # Requête pour définir la date de naissance et l'occupation
-  PREFIX dbr: <http://dbpedia.org/resource/>
+    PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbp: <http://dbpedia.org/property/>
     PREFIX dbo: <http://dbpedia.org/ontology/>
     SELECT DISTINCT ?o1  (str(?label) as ?occupation) ?birthYear
