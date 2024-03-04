@@ -22,3 +22,29 @@
      }
     }
 L'effectif est de 1898 individus
+# Requête pour définir la date de naissance et le lieu de naissance
+    PREFIX dbr: <http://dbpedia.org/resource/>
+    PREFIX dbp: <http://dbpedia.org/property/>
+    PREFIX dbo: <http://dbpedia.org/ontology/>
+    SELECT DISTINCT ?o1  (str(?label) as ?name) ?birthYear
+    WHERE {
+    SELECT DISTINCT ?o1 ?birthDate ?birthYear ?label
+    WHERE { 
+     {
+     {<http://dbpedia.org/resource/List_of_women's_rights_activists> ?p ?o1.}
+     UNION
+     {dbr:List_of_feminists ?p ?o1.}
+     UNION
+     {?o1 ?p dbr:feminist.}
+     UNION
+     {?o1 ?p dbr:Feminism.}
+    }
+    ?o1 a dbo:Person;
+    dbp:birthDate | dbo:birthDate ?birthDate;
+    dbp:birthPlace | dbo:birthPlace ?target.
+    ?target rdfs:label ?label.
+    BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+    FILTER(( ?birthYear > 1815) && LANG(?label) = 'en')
+    }
+   ORDER BY ?birthYear
+   }
