@@ -1,4 +1,4 @@
-# Code qui affiche le nombre de l'effectif
+# Requête pour trouver le nombre de personnes qui compose la population
     PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbp: <http://dbpedia.org/property/>
     PREFIX dbo: <http://dbpedia.org/ontology/>
@@ -21,3 +21,4 @@
     FILTER( ?birthYear > 1815)
      }
     }
+L'effectif est de 1898 individus
