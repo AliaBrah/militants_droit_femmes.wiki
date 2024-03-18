@@ -29,9 +29,9 @@ On obtient 2538 résultats
 
     }
 
-   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
-   }  
-   ORDER BY ?year
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+    }  
+    ORDER BY ?year
 
 # Lister les propriétés disponibles avec effectifs
     SELECT ?p ?propLabel ?eff
