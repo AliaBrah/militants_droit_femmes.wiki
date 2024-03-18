@@ -13,3 +13,4 @@
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
     }  
     ORDER BY ?year 
+On obtient 2538 résultats
