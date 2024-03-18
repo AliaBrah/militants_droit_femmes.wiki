@@ -14,3 +14,25 @@
     }  
     ORDER BY ?year 
 On obtient 2538 résultats
+
+# Lister les propriétés disponibles avec effectifs
+    SELECT ?p ?propLabel ?eff
+    WHERE {
+    {
+    SELECT ?p  (count(*) as ?eff)
+     WHERE {
+      {?item  wdt:P106 wd:Q28692502} 
+     ?item wdt:P31 wd:Q5; # Any instance of a human.
+            wdt:P569 ?birthDate.
+     ?item  ?p ?o.
+     BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+     FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
+     }
+    GROUP BY ?p 
+
+    }
+    ?prop wikibase:directClaim ?p .
+
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+    }  
+    ORDER BY DESC(?eff)
