@@ -36,3 +36,22 @@ On obtient 2538 résultats
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY DESC(?eff)
+
+# Requête pour les occupations des militant.e.s pour le droit des femmes
+    SELECT ?item ?itemLabel ?year ?occupation ?occupationLabel
+    WHERE {
+    {
+    SELECT ?item ?year ?occupation
+     WHERE {
+    {?item  wdt:P106 wd:Q28692502} 
+    ?item wdt:P31 wd:Q5; # Any instance of a human.
+        wdt:P569 ?birthDate.
+    ?item  wdt:P106 ?occupation.
+    BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+    FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
+    }
+    }
+
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+    }  
+    ORDER BY DESC(?eff)
