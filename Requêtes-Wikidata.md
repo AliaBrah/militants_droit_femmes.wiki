@@ -3,7 +3,7 @@
     SELECT DISTINCT ?item ?itemLabel ?year ?birthDate
     WHERE {
     {
-      {?item  wdt:P106 wd:Q28692502} 
+      {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
     }  
     ?item wdt:P31 wd:Q5;  # Any instance of a human.
           wdt:P569 ?birthDate.
