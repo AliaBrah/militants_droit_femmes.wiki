@@ -32,7 +32,25 @@ On obtient 2538 résultats
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY ?year
+# Requête pour la table "occupation" liée à ma liste de personne. Cela liste toutes les occupations
+    SELECT DISTINCT ?occupation ?occupationLabel ?occupationDescription
+    WHERE {
+    {
+    SELECT ?item ?year ?occupation
+    WHERE {
+     {?item  wdt:P106 wd:Q28692502} 
+     ?item wdt:P31 wd:Q5; # Any instance of a human.
+        wdt:P569 ?birthDate.
+     ?item  wdt:P106 ?occupation.
+     BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+     FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
+     }
 
+    }
+
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+    }  
+    ORDER BY DESC(?eff)
 # Lister les propriétés disponibles avec effectifs
     SELECT ?p ?propLabel ?eff
     WHERE {
