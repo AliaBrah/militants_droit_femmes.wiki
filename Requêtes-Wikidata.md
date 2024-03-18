@@ -14,6 +14,24 @@
     }  
     ORDER BY ?year 
 On obtient 2538 résultats
+# Requête pour la table personne de ma base de donnée
+    SELECT DISTINCT ?item ?itemLabel ?year
+    WHERE {
+    {
+    SELECT ?item ?year
+     WHERE {
+     {?item  wdt:P106 wd:Q28692502} 
+    ?item wdt:P31 wd:Q5; # Any instance of a human.
+        wdt:P569 ?birthDate.
+     BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+     FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
+     }
+
+    }
+
+   SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+   }  
+   ORDER BY ?year
 
 # Lister les propriétés disponibles avec effectifs
     SELECT ?p ?propLabel ?eff
