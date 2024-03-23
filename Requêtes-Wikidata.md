@@ -37,7 +37,7 @@ On obtient 2538 résultats
     }  
     ORDER BY DESC(?eff)
 Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/proprietes_militant.csv) des propriétés de la populations de militant.e.s pour le droit des femmes.
-# Requête pour la table personne de ma base de donnée
+# Requête pour la table personne de la base de donnée
     SELECT DISTINCT ?item ?itemLabel ?year
     WHERE {
     {
@@ -74,7 +74,7 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY DESC(?eff)
-# Requête pour faire une table des occupation pour la base de donnée
+# Requête pour faire une table des occupations pour la base de donnée
     SELECT DISTINCT ?occupation ?occupationLabel ?occupationDescription
     WHERE {
     {
@@ -93,6 +93,7 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY DESC(?eff)
+Voici la table en CSV de cette requête. **Cette table a été importée dans la base de donnée.**
 
 # Requête lister les personnes et leurs occupations
     SELECT DISTINCT ?item ?itemLabel ?occupation ?occupationLabel
@@ -113,7 +114,7 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     }  
     ORDER BY ?year
 Voici la table en CSV juste avec le label de l'occupation sans sa "clé primaire"
-# Requête pour les occupations et leur date de naissance des militant.e.s pour le droit des femmes
+# Requête pour faire une table pour la base de donnée qui lie les personnes et leurs occupations
     SELECT ?item ?itemLabel ?year ?occupation ?occupationLabel
     WHERE {
     {
@@ -131,4 +132,4 @@ Voici la table en CSV juste avec le label de l'occupation sans sa "clé primaire
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY ?year
-Cette table est la table qui relie les personnes et leurs occupation dans la base de données. Elle est accessible ici.
+Voici la table en CSV de cette requête. **Cette table a été importée dans la base de donnée.**
