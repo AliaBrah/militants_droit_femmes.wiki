@@ -76,7 +76,7 @@ Voici la [liste en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     }  
     ORDER BY DESC(?eff)
 
-# Requête pour les occupations des militant.e.s pour le droit des femmes
+# Requête pour les occupations et leur date de naissance des militant.e.s pour le droit des femmes
     SELECT ?item ?itemLabel ?year ?occupation ?occupationLabel
     WHERE {
     {
