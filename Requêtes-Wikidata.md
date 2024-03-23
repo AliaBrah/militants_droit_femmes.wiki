@@ -93,7 +93,7 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY DESC(?eff)
-Voici la table en CSV de cette requête. **Cette table a été importée dans la base de donnée.**
+Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/occupation_wiki_import.csv) de cette requête. **Cette table a été importée dans la base de donnée.**
 
 # Requête lister les personnes et leurs occupations
     SELECT DISTINCT ?item ?itemLabel ?occupation ?occupationLabel
