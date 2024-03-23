@@ -56,7 +56,7 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY ?year
-Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/personne_date_wiki_import.csv) de cette requête. **Cette table a été importée dans la base de donnée.**
+Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/personne_wiki_import.csv) de cette requête. **Cette table a été importée dans la base de donnée.**
 # Requête pour lister les occupations et le nombre de personnes par occupations des militant.e.s pour le droit des femmes.
     SELECT DISTINCT ?occupation ?eff ?occupationLabel ?occupationDescription
     WHERE {
