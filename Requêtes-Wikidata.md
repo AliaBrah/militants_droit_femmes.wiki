@@ -111,4 +111,5 @@ Voici la table en CSV juste avec le label de l'occupation sans sa "clé primaire
 
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
-    ORDER BY DESC(?eff)
+    ORDER BY ?year
+Cette table est la table qui relie les personnes et leurs occupation dans la base de données. Elle est accessible ici.
