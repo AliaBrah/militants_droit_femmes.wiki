@@ -55,7 +55,7 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY ?year
-Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/personne_date_wiki_import.csv) de cette requête.
+Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/personne_date_wiki_import.csv) de cette requête. **Cette table a été importée dans la base de donnée.**
 # Requête pour lister les occupations et le nombre de personnes par occupations des militant.e.s pour le droit des femmes.
     SELECT DISTINCT ?occupation ?eff ?occupationLabel ?occupationDescription
     WHERE {
@@ -74,8 +74,27 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY DESC(?eff)
+# Requête pour faire une table des occupation pour la base de donnée
+    SELECT DISTINCT ?occupation ?occupationLabel ?occupationDescription
+    WHERE {
+    {
+    SELECT ?item ?year ?occupation
+    WHERE {
+    {?item  wdt:P106 wd:Q28692502} 
+    ?item wdt:P31 wd:Q5; # Any instance of a human.
+        wdt:P569 ?birthDate.
+    ?item  wdt:P106 ?occupation.
+    BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+    FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
+    }
 
-# Requête pour faire une table pour la base de données avec les personnes et leurs occupations
+    }
+
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+    }  
+    ORDER BY DESC(?eff)
+
+# Requête lister les personnes et leurs occupations
     SELECT DISTINCT ?item ?itemLabel ?occupation ?occupationLabel
     WHERE {
     {
