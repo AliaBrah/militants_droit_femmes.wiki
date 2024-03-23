@@ -56,22 +56,21 @@ Voici la [liste en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     }  
     ORDER BY ?year
 Voici la [liste en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/personne_date_wiki_import.csv) de cette requête.
-# Requête pour la table "occupation" liée à ma liste de personne. Cela liste toutes les occupations
-    SELECT DISTINCT ?occupation ?occupationLabel ?occupationDescription
+# Requête pour liste les occupations et le nombre de personnes par occupations des militant.e.s pour le droit des femmes.
+    SELECT DISTINCT ?occupation ?eff ?occupationLabel ?occupationDescription
     WHERE {
     {
-    SELECT ?item ?year ?occupation
+    SELECT ?occupation (count(*) as ?eff)
     WHERE {
-     {?item  wdt:P106 wd:Q28692502} 
+    {?item  wdt:P106 wd:Q28692502} 
      ?item wdt:P31 wd:Q5; # Any instance of a human.
-        wdt:P569 ?birthDate.
+          wdt:P569 ?birthDate.
      ?item  wdt:P106 ?occupation.
      BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
      FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
      }
-
+    GROUP BY ?occupation
     }
-
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY DESC(?eff)
