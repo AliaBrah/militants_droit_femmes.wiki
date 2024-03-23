@@ -114,7 +114,7 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY ?year
-Voici la table en CSV juste avec le label de l'occupation sans sa "clé primaire"
+Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/personne_occupations_wiki_import.csv) juste avec le label de l'occupation sans sa "clé primaire"
 # Requête pour faire une table pour la base de donnée qui lie les personnes et leurs occupations
     SELECT ?item ?itemLabel ?year ?occupation ?occupationLabel
     WHERE {
