@@ -36,7 +36,7 @@ On obtient 2538 résultats
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY DESC(?eff)
-Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/proprietes_militant.csv) des propriétés de la populations de militant.e.s pour le droit des femmes.
+Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/effectif_proprietes_militant_wiki_import.csv) des propriétés de la populations de militant.e.s pour le droit des femmes.
 # Requête pour la table personne de la base de donnée
     SELECT DISTINCT ?item ?itemLabel ?year
     WHERE {
