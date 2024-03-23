@@ -32,6 +32,7 @@ On obtient 2538 résultats
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY ?year
+Voici la [liste en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/personne_date_wiki_import.csv)de cette requête.
 # Requête pour la table "occupation" liée à ma liste de personne. Cela liste toutes les occupations
     SELECT DISTINCT ?occupation ?occupationLabel ?occupationDescription
     WHERE {
