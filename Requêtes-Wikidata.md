@@ -37,18 +37,19 @@ On obtient 2538 résultats
     }  
     ORDER BY DESC(?eff)
 Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/effectif_proprietes_militant_wiki_import.csv) des propriétés de la populations de militant.e.s pour le droit des femmes.
-# Requête pour la table personne de la base de donnée
-    SELECT DISTINCT ?item ?itemLabel ?year
+# Requête pour la table personne de la base de donnée (propriétés des personnes année de naissance et genre)
+    SELECT DISTINCT ?item ?itemLabel ?year ?genreLabel
     WHERE {
     {
-    SELECT ?item ?year
-     WHERE {
-     {?item  wdt:P106 wd:Q28692502} 
+    SELECT ?item ?year ?genre
+    WHERE {
+    {?item  wdt:P106 wd:Q28692502} 
     ?item wdt:P31 wd:Q5; # Any instance of a human.
-        wdt:P569 ?birthDate.
-     BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
-     FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
-     }
+    wdt:P569 ?birthDate.
+    ?item wdt:P21 ?genre.
+    BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+    FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
+    }
 
     }
 
