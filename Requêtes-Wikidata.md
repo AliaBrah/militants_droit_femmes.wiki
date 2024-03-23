@@ -36,7 +36,7 @@ On obtient 2538 résultats
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY DESC(?eff)
-Voici la [liste en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/proprietes_militant.csv) des propriétés de la populations de militant.e.s pour le droit des femmes.
+Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/proprietes_militant.csv) des propriétés de la populations de militant.e.s pour le droit des femmes.
 # Requête pour la table personne de ma base de donnée
     SELECT DISTINCT ?item ?itemLabel ?year
     WHERE {
@@ -55,7 +55,7 @@ Voici la [liste en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY ?year
-Voici la [liste en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/personne_date_wiki_import.csv) de cette requête.
+Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/personne_date_wiki_import.csv) de cette requête.
 # Requête pour lister les occupations et le nombre de personnes par occupations des militant.e.s pour le droit des femmes.
     SELECT DISTINCT ?occupation ?eff ?occupationLabel ?occupationDescription
     WHERE {
@@ -75,6 +75,25 @@ Voici la [liste en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     }  
     ORDER BY DESC(?eff)
 
+# Requête pour faire une table pour la base de données avec les personnes et leurs occupations
+    SELECT DISTINCT ?item ?itemLabel ?occupation ?occupationLabel
+    WHERE {
+    {
+    SELECT ?item ?year ?occupation
+    WHERE {
+    {?item  wdt:P106 wd:Q28692502} 
+    ?item wdt:P31 wd:Q5; # Any instance of a human.
+    wdt:P569 ?birthDate.
+    ?item  wdt:P106 ?occupation.
+    BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+    FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
+    }
+    }
+
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+    }  
+    ORDER BY ?year
+Voici la table en CSV juste avec le label de l'occupation sans sa "clé primaire"
 # Requête pour les occupations et leur date de naissance des militant.e.s pour le droit des femmes
     SELECT ?item ?itemLabel ?year ?occupation ?occupationLabel
     WHERE {
