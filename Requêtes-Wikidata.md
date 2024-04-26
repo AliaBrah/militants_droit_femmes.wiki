@@ -151,5 +151,7 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     }
 
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
-   }  
-   ORDER BY ?year
+    }  
+    ORDER BY ?year
+
+Le problème rencontré ici est qu'il y a plus de personne que dans l'échantillon de personnes que nous avons choisi
