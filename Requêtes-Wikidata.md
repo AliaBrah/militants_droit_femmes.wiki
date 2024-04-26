@@ -134,3 +134,22 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     }  
     ORDER BY ?year
 Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/liaison_personne_occupation_wiki_import.csv) de cette requête. **Cette table a été importée dans [la base de données](https://github.com/AliaBrah/militants_droit_femmes/tree/main/S_2/base_donnee).**
+
+# Requête pour faire une table pour la base de donnée qui lie les personnes et leurs nationalités
+    SELECT DISTINCT ?item ?itemLabel ?year ?nationalite ?nationaliteLabel
+    WHERE {
+     {
+     SELECT ?item ?year ?nationalite
+     WHERE {
+      {?item  wdt:P106 wd:Q28692502} 
+      ?item wdt:P31 wd:Q5; # Any instance of a human.
+      wdt:P569 ?birthDate.
+      ?item  wdt:P27 ?nationalite.
+      BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+      FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
+     }
+    }
+
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+   }  
+   ORDER BY ?year
