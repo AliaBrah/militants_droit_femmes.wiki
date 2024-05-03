@@ -121,7 +121,13 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     {
     SELECT ?item ?year ?occupation
     WHERE {
-    {?item  wdt:P106 wd:Q28692502} 
+    {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
+    UNION
+    {?item  wdt:P106 wd:Q1476215} # défenseur des droits de l'homme
+    UNION
+    {?item  wdt:P106 wd:Q19509201} # activistes droits LGBTQIA+
+    UNION
+    {?item  wdt:P106 wd:Q61048378} # activistes pour le climat
     ?item wdt:P31 wd:Q5; # Any instance of a human.
     wdt:P569 ?birthDate.
     ?item  wdt:P106 ?occupation.
@@ -140,7 +146,13 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     {
     SELECT ?item ?year ?occupation
      WHERE {
-    {?item  wdt:P106 wd:Q28692502} 
+    {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
+    UNION
+    {?item  wdt:P106 wd:Q1476215} # défenseur des droits de l'homme
+    UNION
+    {?item  wdt:P106 wd:Q19509201} # activistes droits LGBTQIA+
+    UNION
+    {?item  wdt:P106 wd:Q61048378} # activistes pour le climat
     ?item wdt:P31 wd:Q5; # Any instance of a human.
         wdt:P569 ?birthDate.
     ?item  wdt:P106 ?occupation.
@@ -160,7 +172,13 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
      {
      SELECT ?item ?year ?nationalite
      WHERE {
-      {?item  wdt:P106 wd:Q28692502} 
+     {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
+     UNION
+     {?item  wdt:P106 wd:Q1476215} # défenseur des droits de l'homme
+     UNION
+     {?item  wdt:P106 wd:Q19509201} # activistes droits LGBTQIA+
+     UNION
+     {?item  wdt:P106 wd:Q61048378} # activistes pour le climat
       ?item wdt:P31 wd:Q5; # Any instance of a human.
       wdt:P569 ?birthDate.
       ?item  wdt:P27 ?nationalite.
