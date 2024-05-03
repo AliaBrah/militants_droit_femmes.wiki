@@ -28,7 +28,7 @@ On obtient 6903 résultats
     {
     SELECT ?p  (count(*) as ?eff)
      WHERE {
-      {?item  wdt:P106 wd:Q28692502} 
+      {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
       UNION
       {?item  wdt:P106 wd:Q1476215} # défenseur des droits de l'homme
       UNION
@@ -56,7 +56,7 @@ Les propriétés principales qui ressortent sont l'occupation, la date de naissa
     {
     SELECT ?item ?year ?genre
     WHERE {
-    {?item  wdt:P106 wd:Q28692502} 
+    {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
     ?item wdt:P31 wd:Q5; # Any instance of a human.
     wdt:P569 ?birthDate.
     ?item wdt:P21 ?genre.
