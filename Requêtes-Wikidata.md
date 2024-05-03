@@ -1,9 +1,16 @@
-# Militants et militantes pour le droit des femmes du 19ème et 20ème siècle
+Suite à une population trop restreinte, comme mon analyse traite seulement des militant.es pour le droit des femmes, j'ai élargi la population aux activistes pour les droits humains, les LGBTQIA+ et le climat.
+# Militants et militantes code de base
 
-    SELECT DISTINCT ?item ?itemLabel ?year ?birthDate
+    SELECT DISTINCT ?item ?itemLabel ?year
     WHERE {
     {
       {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
+      UNION
+      {?item  wdt:P106 wd:Q1476215} # défenseur des droits de l'homme
+      UNION
+      {?item  wdt:P106 wd:Q19509201} # activistes droits LGBTQIA+
+      UNION
+     {?item  wdt:P106 wd:Q61048378} # activistes pour le climat
     }  
     ?item wdt:P31 wd:Q5;  # Any instance of a human.
           wdt:P569 ?birthDate.
@@ -13,15 +20,22 @@
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
     }  
     ORDER BY ?year 
-On obtient 2538 résultats
+On obtient 6903 résultats
 
-# Lister les propriétés disponibles avec effectifs
+# Lister les propriétés disponibles liées à la population avec les effectifs par propriété
     SELECT ?p ?propLabel ?eff
     WHERE {
     {
     SELECT ?p  (count(*) as ?eff)
      WHERE {
       {?item  wdt:P106 wd:Q28692502} 
+      UNION
+      {?item  wdt:P106 wd:Q1476215} # défenseur des droits de l'homme
+      UNION
+      {?item  wdt:P106 wd:Q19509201} # activistes droits LGBTQIA+
+      UNION
+     {?item  wdt:P106 wd:Q61048378} # activistes pour le climat
+    }
      ?item wdt:P31 wd:Q5; # Any instance of a human.
             wdt:P569 ?birthDate.
      ?item  ?p ?o.
