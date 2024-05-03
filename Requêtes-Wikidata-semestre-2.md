@@ -178,3 +178,5 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY ?nationaliteLabel
+
+Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/liaison_personne_occupation_wiki_import.csv)
