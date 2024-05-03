@@ -128,7 +128,7 @@ Nous pouvons souligner que les militant.es pour les droits humains sont majorita
     ORDER BY DESC(?eff)
 Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/occupation_wiki_import.csv) de cette requête. **Cette table a été importée dans [la base de données](https://github.com/AliaBrah/militants_droit_femmes/tree/main/S_2/base_donnee).**
 
-# Requête lister les personnes et leurs occupations
+# Requête pour créer la table de liaison entre les personnes et leurs occupations
     SELECT DISTINCT ?item ?itemLabel ?occupation ?occupationLabel
     WHERE {
     {
