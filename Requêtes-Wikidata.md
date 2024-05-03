@@ -128,32 +128,7 @@ Nous pouvons souligner que les militant.es pour les droits humains sont majorita
     ORDER BY DESC(?eff)
 Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/occupation_wiki_import.csv) de cette requête. **Cette table a été importée dans [la base de données](https://github.com/AliaBrah/militants_droit_femmes/tree/main/S_2/base_donnee).**
 
-# Requête pour créer la table de liaison entre les personnes et leurs occupations
-    SELECT DISTINCT ?item ?itemLabel ?occupation ?occupationLabel
-    WHERE {
-    {
-    SELECT ?item ?year ?occupation
-    WHERE {
-    {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
-    UNION
-    {?item  wdt:P106 wd:Q1476215} # défenseur des droits de l'homme
-    UNION
-    {?item  wdt:P106 wd:Q19509201} # activistes droits LGBTQIA+
-    UNION
-    {?item  wdt:P106 wd:Q61048378} # activistes pour le climat
-    ?item wdt:P31 wd:Q5; # Any instance of a human.
-    wdt:P569 ?birthDate.
-    ?item  wdt:P106 ?occupation.
-    BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
-    FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
-    }
-    }
-
-    SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
-    }  
-    ORDER BY ?year
-Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/personne_occupations_wiki_import.csv) juste avec le label de l'occupation sans sa "clé primaire"
-# Requête pour faire une table pour la base de donnée qui lie les personnes et leurs occupations
+# Requête pour créer la table de liaison entre les personnes et leurs occupations pour la base de données
     SELECT ?item ?itemLabel ?year ?occupation ?occupationLabel
     WHERE {
     {
