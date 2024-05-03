@@ -179,4 +179,4 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     }  
     ORDER BY ?nationaliteLabel
 
-Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/liaison_personne_occupation_wiki_import.csv)
+Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/wikidata_import_nationalite.csv)
