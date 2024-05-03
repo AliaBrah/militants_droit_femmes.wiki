@@ -76,13 +76,19 @@ Les propriétés principales qui ressortent sont l'occupation, la date de naissa
     }  
     ORDER BY ?year
 Cette requête donne les données pour la base de données. Les effectifs de la population ou le genre et l'année de naissance sont renseignés s'élève à 6917 individus. Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/personne_wiki_import.csv) de cette requête. **Cette table a été importée dans [la base de données](https://github.com/AliaBrah/militants_droit_femmes/tree/main/S_2/base_donnee).**
-# Requête pour lister les occupations et le nombre de personnes par occupations des militant.e.s pour le droit des femmes.
+# Requête pour lister les occupations et le nombre de personnes par occupations
     SELECT DISTINCT ?occupation ?eff ?occupationLabel ?occupationDescription
     WHERE {
     {
     SELECT ?occupation (count(*) as ?eff)
     WHERE {
-    {?item  wdt:P106 wd:Q28692502} 
+     {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
+     UNION
+     {?item  wdt:P106 wd:Q1476215} # défenseur des droits de l'homme
+     UNION
+     {?item  wdt:P106 wd:Q19509201} # activistes droits LGBTQIA+
+     UNION
+     {?item  wdt:P106 wd:Q61048378} # activistes pour le climat
      ?item wdt:P31 wd:Q5; # Any instance of a human.
           wdt:P569 ?birthDate.
      ?item  wdt:P106 ?occupation.
@@ -94,13 +100,20 @@ Cette requête donne les données pour la base de données. Les effectifs de la 
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY DESC(?eff)
+Nous pouvons souligner que les militant.es pour les droits humains sont majoritaires, cependant c'est une catégorie englobante. En second vient les militant.es pour le droit des femmes et ensuite pour les LGBTQIA+. La population qui milite pour le climat est très réduite 189 personnes.
 # Requête pour faire une table des occupations pour la base de donnée
     SELECT DISTINCT ?occupation ?occupationLabel ?occupationDescription
     WHERE {
     {
     SELECT ?item ?year ?occupation
     WHERE {
-    {?item  wdt:P106 wd:Q28692502} 
+     {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
+     UNION
+     {?item  wdt:P106 wd:Q1476215} # défenseur des droits de l'homme
+     UNION
+     {?item  wdt:P106 wd:Q19509201} # activistes droits LGBTQIA+
+     UNION
+     {?item  wdt:P106 wd:Q61048378} # activistes pour le climat
     ?item wdt:P31 wd:Q5; # Any instance of a human.
         wdt:P569 ?birthDate.
     ?item  wdt:P106 ?occupation.
