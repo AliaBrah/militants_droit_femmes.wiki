@@ -180,3 +180,28 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     ORDER BY ?nationaliteLabel
 
 Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/wikidata_import_nationalite.csv)
+
+# Requête pour déterminer l'endroit où les individus de la population a étudié
+    SELECT DISTINCT ?item ?itemLabel ?year ?universite ?universiteLabel
+    WHERE {
+    {
+     SELECT ?item ?year ?universite
+     WHERE {
+      {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
+      UNION
+      {?item  wdt:P106 wd:Q1476215} # défenseur des droits de l'homme
+      UNION
+      {?item  wdt:P106 wd:Q19509201} # activistes droits LGBTQIA+
+      UNION
+      {?item  wdt:P106 wd:Q61048378} # activistes pour le climat
+      ?item wdt:P31 wd:Q5; # Any instance of a human.
+      wdt:P569 ?birthDate.
+      ?item  wdt:P69 ?universite.
+      BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+      FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
+     }
+    }
+
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+    }  
+    ORDER BY ?universiteLabel
