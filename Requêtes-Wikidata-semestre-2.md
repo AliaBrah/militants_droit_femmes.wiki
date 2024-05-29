@@ -205,3 +205,27 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY ?universiteLabel
+
+# Requête pour déterminer le lieu de naissance de chaque individus de la population analysée
+    SELECT DISTINCT ?item ?itemLabel ?year ?lieunaissance ?lieunaissanceLabel ?coordinates # ?type ?typeLabel
+    WHERE {
+     {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
+     UNION
+     {?item  wdt:P106 wd:Q1476215} # défenseur des droits de l'homme
+     UNION
+     {?item  wdt:P106 wd:Q19509201} # activistes droits LGBTQIA+
+     UNION
+     {?item  wdt:P106 wd:Q61048378} # activistes pour le climat
+     ?item wdt:P31 wd:Q5; # Any instance of a human.
+     wdt:P569 ?birthDate.
+     ?item  wdt:P19 ?lieunaissance.
+      OPTIONAL {
+            ?lieunaissance wdt:P625 ?coordinates.
+              # ?birthPlace  wdt:P31 ?type
+          }
+     BIND(REPLACE(str(?birthDate), "(.*)([0-9]{4})(.*)", "$2") AS ?year)
+     FILTER(xsd:integer(?year) > 1815 && xsd:integer(?year) < 2000)
+
+    SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
+    }
+    ORDER BY ?birthDate
