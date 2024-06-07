@@ -34,7 +34,7 @@ Pour ce faire nous proposons via différents types de statistiques descriptives 
 * [Requêtes SPARQL sur Wikidata pour la population des militant.es](https://github.com/AliaBrah/militants_droit_femmes/wiki/Requêtes-Wikidata-semestre-2)
 
 ## Analyse statistique descriptive
-* Analyse de la distribution temporelle sur le genre
+* [Analyse de la distribution temporelle et géographique du genre](https://github.com/AliaBrah/militants_droit_femmes/wiki/Analyse-sur-la-distribution-temporelle-et-géographique-du-genre)
 * Analyse multivariée
 * Analyse de réseaux 
 * Analyse de distribution spatiale
