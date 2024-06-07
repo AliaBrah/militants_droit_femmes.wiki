@@ -16,3 +16,6 @@ Ce projet a pour but d'analyser le profil des personnes militant pour le droit d
 * [Requêtes SQL](https://github.com/AliaBrah/militants_droit_femmes/wiki/Requêtes-SQL)
 * [Requêtes SPARQL](https://github.com/AliaBrah/militants_droit_femmes/wiki/Requêtes-SPARQL)
 * [Créer un graphique](https://github.com/AliaBrah/militants_droit_femmes/wiki/Créer-un-graphique-qui-représente-par-tranche-de-50-ans-les-personnes-militant.e.s-entre-1500-et-2001)
+
+# Les militant.es pour les droits de l'homme, des femmes, des LGBTQIA+ et pour le climat
+Ce projet est une extension du projet ci-dessus. Nous avions commencé par une analyse très restreinte des personnes militant pour le droit des femmes. Cette population, pour des besoin méthodologique a été élargie à différents types de militantisme. Cela dans le but d'y appliquer une analyse de statistiques descriptives afin de pouvoir rendre visibles à un niveau global le profil (métier, origines, réseaux,...) des militant.es.
