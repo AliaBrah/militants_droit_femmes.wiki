@@ -1,0 +1,1 @@
+![sda](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/naissances_distribution_10ans_genre.jpg)
