@@ -29,7 +29,7 @@ Cette recherche a pour but de répondre aux questions suivantes:
 * Existe-t-il des réseaux de militant.es et peut-on faire ressortir certaines personnes qui font le lien entre les différents réseaux ?
 
 ## Récupération de données
-Pour ce faire nous proposons via différents types de statistiques descriptives une analyse sur une population d'environ 6000 personnes, qui sont nées entre 1813 et 1999 et venant du monde entier. Les données ont été extraites de Wikidata grâce à des requêtes SPARQL que l'on peut retrouver ici:
+Pour ce faire nous proposons via différents types de statistiques descriptives une analyse sur une population d'environ 6000 personnes, qui sont nées entre 1816 et 1999 et venant du monde entier. Les données ont été extraites de Wikidata grâce à des requêtes SPARQL que l'on peut retrouver ici:
 
 * [Requêtes SPARQL sur Wikidata pour la population des militant.es](https://github.com/AliaBrah/militants_droit_femmes/wiki/Requêtes-Wikidata-semestre-2)
 
