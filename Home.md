@@ -18,4 +18,17 @@ Ce projet a pour but d'analyser le profil des personnes militant pour le droit d
 * [Créer un graphique](https://github.com/AliaBrah/militants_droit_femmes/wiki/Créer-un-graphique-qui-représente-par-tranche-de-50-ans-les-personnes-militant.e.s-entre-1500-et-2001)
 
 # Les militant.es pour les droits de l'homme, des femmes, des LGBTQIA+ et pour le climat
-Ce projet est une extension du projet ci-dessus. Nous avions commencé par une analyse très restreinte des personnes militant pour le droit des femmes. Cette population, pour des besoin méthodologique a été élargie à différents types de militantisme. Cela dans le but d'y appliquer une analyse de statistiques descriptives afin de pouvoir rendre visibles à un niveau global le profil (métier, origines, réseaux,...) des militant.es.
+Ce projet est une extension du projet ci-dessus. Nous avions commencé par une analyse très restreinte des personnes militant pour le droit des femmes. Cette population, pour des besoins méthodologiques a été élargie à différents types de militantisme. Cela dans le but d'y appliquer une analyse de statistiques descriptives afin de pouvoir rendre visibles à un niveau mondial le profil (métier, origines, réseaux,...) des militant.es.
+
+Cette recherche a pour but de répondre aux questions suivantes: 
+* Existe-t-il un profil type de militant.es ?
+* Existe-t-il une disparité entre les genres dans les profils des militant.es et si oui comment celle-ci évolue-t-elle ?
+* Existe-t-il des profils différents par rapport à la cause pour laquelle l'on milite ?
+* Existe-t-il des réseaux de militant.es et peut-on faire ressortir certaines personnes qui font le lien entre les différents réseaux ?
+
+
+Pour ce faire nous proposons via différents types de statistiques descriptives une analyse sur une population d'environ 6000 personnes, qui sont nées entre 1813 et 1999 et venant du monde entier. Les données ont été extraites de Wikidata grâce à des requêtes SPARQL que l'on peut retrouver ici:
+
+* Requêtes SPARQL sur Wikidata pour la population des militant.es
+
+*   
