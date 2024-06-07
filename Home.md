@@ -38,3 +38,4 @@ Pour ce faire nous proposons via différents types de statistiques descriptives 
 * Analyse multivariée
 * Analyse de réseaux 
 * Analyse de distribution spatiale
+
