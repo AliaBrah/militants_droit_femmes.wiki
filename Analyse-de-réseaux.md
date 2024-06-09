@@ -1,4 +1,4 @@
-Cette page a pour de démontrer les réseaux qui existent entre les différents militant.es. Pour ce faire, nous nous sommes appuyés sur leur formation en créant des relations entre les personnes lorsque celles-ci ont étudié dans la même université et lors de la même période. Ci-dessous voici les graphes principaux de cette analyse et [ici](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/analyse_reseaux.ipynb)le carnet python.
+Cette page a pour de démontrer les réseaux qui existent entre les différents militant.es. Pour ce faire, nous nous sommes appuyés sur leur formation en créant des relations entre les personnes lorsque celles-ci ont étudié dans la même université et lors de la même période. Ci-dessous voici les graphes principaux de cette analyse et [ici](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/analyse_reseaux.ipynb), le carnet python.
 
 ## Graphe bipartite 1850-1900
 ![bipartite](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/graphe_deux_sommets.jpg)
