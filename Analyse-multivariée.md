@@ -7,4 +7,7 @@ Pour garder une cohérence, nous avons analyser seulement la population qui a v�
 
 En général nous pouvons dire que le militantisme pour la cause des droits humains, des femmes et des LGBTQIA+ et lié avec une activité d'écriture et ou d'enseignement au niveau scolaire ou universitaire.
 
-* **Profils éloignés de la moyenne**: une personne originaire d'Europe, née entre 1941 et 1965 qui milite pour plus de droits humains et qui a comme activité d'être écrivain.ne.
+* **Profils éloignés de la moyenne**: une personne originaire d'Afrique, née entre 1991 et 2015 qui milite pour le climat et qui a comme activité d'être un scientifique spécialiste en sciences expérimtentale.
+
+Nous pouvons souligner que ce profil est éloigné car il y a beaucoup moins de militants pour le climat, de personnes originaire d'Afrique, ayant une formation universitaire dans les sciences expérimentales et nées après 1991. Il est donc normal que les profils qui combinent toutes ces modalités ressortent comme étant très éloignées de la moyenne.
+Cependant ce qui peut-être intéressant c'est que nous pouvons faire une hypothèse quant au profil type de la personne qui milite pour le climat. Elle serait plutôt jeune c'est-à-dire née après 1980, venant du Sud global, notamment de l'Amérique du Sud ou de l'Afrique et ayant eu une formation universitaire formant à un savoir très précis sur le fonctionnement climatique.
