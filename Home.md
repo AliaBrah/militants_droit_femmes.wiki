@@ -37,4 +37,4 @@ Pour ce faire nous proposons via différents types de statistiques descriptives 
 * [Analyse de la distribution temporelle et géographique du genre](https://github.com/AliaBrah/militants_droit_femmes/wiki/Analyse-sur-la-distribution-temporelle-et-géographique-du-genre)
 * [Analyse multivariée](https://github.com/AliaBrah/militants_droit_femmes/wiki/Analyse-multivariée)
 * [Analyse de réseaux](https://github.com/AliaBrah/militants_droit_femmes/wiki/Analyse-de-réseaux)
-* [Analyse de distribution ](https://github.com/AliaBrah/militants_droit_femmes/wiki/Analyse-de-distribution-spatiale)
+* [Analyse de distribution spatiale](https://github.com/AliaBrah/militants_droit_femmes/wiki/Analyse-de-distribution-spatiale)
