@@ -1,4 +1,4 @@
-Suite à une population trop restreinte, comme mon analyse traite seulement des militant.es pour le droit des femmes, j'ai élargi la population aux activistes pour les droits humains, les LGBTQIA+ et le climat.
+À cause d'une population trop restreinte, nous avons élargi la population aux activistes pour les droits humains, les LGBTQIA+ et le climat.
 # Militants et militantes code de base
 
     SELECT DISTINCT ?item ?itemLabel ?year
