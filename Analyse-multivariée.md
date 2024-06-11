@@ -29,3 +29,7 @@ Nous pouvons souligner que ce profil est éloigné car toutes ces modalités son
  
 Il est donc normal que les profils qui combinent toutes ces modalités ressortent comme étant très éloignées de la moyenne.
 Cependant ce qui peut-être intéressant c'est que nous pouvons faire une hypothèse quant au profil type de la personne qui milite pour le climat. Elle serait plutôt jeune c'est-à-dire née après 1980, venant du Sud global, notamment de l'Amérique du Sud ou de l'Afrique et ayant eu une formation universitaire formant à un savoir très précis sur le fonctionnement climatique.
+
+### Analyse factorielle
+Comme nous pouvons le souligner grâce aux fréquences de chaque axe, nous avons besoin au minimum de quatre plans factorielle pour pouvoir exprimer les variances qui existent dans cette analyse multivariée.
+![fréquence cumulée](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/freq_multi.png)
