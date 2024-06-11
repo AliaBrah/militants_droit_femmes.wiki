@@ -7,19 +7,15 @@ De plus, nous avons exclu certaines modalités qui sont les moins fréquentes. C
 * Pour le métier principal _d2_, nous avons mis de côté les modalités "féministe" et "religieuse_ses".
 * Pour l'occupation secondaire _d3_, nous avons mis de côté les profil où il n'y a pas d'occupation et la modalité "santé".
 ## Résultats
+### Individus proche du profil moyen
+![profil_moy](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/profil_moyen.png)
+### Combinaisons les plus fréquentes
+![combi_freq](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/combinaison_freq.png)
+### Individus moyennement distants du profil moyen
+![profil_moy_dist](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/profil_moyen_dist.png)
+### Individus très distants du profil moyen
+![profil_dist](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/profil_distant.png)
 
-per_25     origine_geo  o1               o2               o3             
-1966-1990  Asie         d1_acti_humains  d2_ecrivain_ne   d3_ecrivain_ne     81
-1941-1965  Europe       d1_acti_humains  d2_ecrivain_ne   d3_ecrivain_ne     80
-                        d1_acti_LGBT     d2_ecrivain_ne   d3_ecrivain_ne     76
-1966-1990  Europe       d1_acti_humains  d2_ecrivain_ne   d3_ecrivain_ne     63
-1916-1940  Europe       d1_acti_humains  d2_ecrivain_ne   d3_ecrivain_ne     62
-1941-1965  Europe       d1_acti_femmes   d2_ecrivain_ne   d3_ecrivain_ne     57
-           Asie         d1_acti_humains  d2_ecrivain_ne   d3_ecrivain_ne     52
-1966-1990  Europe       d1_acti_LGBT     d2_ecrivain_ne   d3_ecrivain_ne     48
-                        d1_acti_femmes   d2_ecrivain_ne   d3_ecrivain_ne     48
-1941-1965  Europe       d1_acti_femmes   d2_enseignement  d3_enseignement    45
-dtype: int64
 * **Profils les plus fréquents**: une personne originaire d'Asie, née entre 1966 et 1990 qui milite pour plus de droits humains et qui a comme activité d'être écrivain.ne.
 * **Profils les plus fréquents**: une personne originaire d'Europe, née entre 1941 et 1965 qui milite pour plus de droits humains et qui a comme activité d'être écrivain.ne.
 
