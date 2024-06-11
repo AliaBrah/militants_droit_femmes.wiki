@@ -8,13 +8,29 @@ Les résultats sont issus de [ce carnet python](https://github.com/AliaBrah/mili
 ## Analyse bivariée de la proportion de femmes et d'hommes dans le temps et par continent lors du XXe siècle
 Les résultats sont issus de [ce carnet python](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/analyse_genre.ipynb).
 ### Tableau de contingence de la population totale
-Suite à l'analyse du tableau de contingence, que l'on peut retrouver dans [ce carnet python](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/analyse_genre.ipynb), nous pouvons dire qu'il serait plus intéressant d'effectuer une analyse du XXe siècle, car le XIXe représente peu de personnes et beaucoup de femmes. Il n'y a d'ailleurs aucune personne LGBTQIA+. Nous allons donc utiliser les données à partir de la génération de 1891 en enlevant les personnes LGBTQIA+ comme leur nombre n'est pas suffisant. De plus, l'Océanie n'est pas incluse dans l'analyse, car les effectifs sont trop petits ce qui fausserait les résultats.
+![tableau de contingence 19_20](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tableau_19_20.png)
+Ce tableau de contingence permet de démontrer qu'il serait plus intéressant d'effectuer une analyse du XXe siècle, car le XIXe représente peu de personnes et beaucoup de femmes. Il n'y a d'ailleurs aucune personne LGBTQIA+. Nous allons donc utiliser les données à partir de la génération de 1891 en ne prenant pas en compte les personnes LGBTQIA+ comme leur nombre n'est pas suffisant et cela risquerait de biaiser l'analyse.
 
-#### Diagramme de résidus pondérés pour le XXe siècle
+### Tableau de contingence: Continent et genre XXe siècle
+![tableau contingence XX](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tableau_20_continent.png)
+Comme nous pouvons le souligner, nous avons préférer ne pas mettre l'Océanie dans ce tableau de contingence qui sert à générer le diagramme de résidus pondérés qui suit. La raison est la même que pour la population de personnes LGBTQIA+.
+
+#### Diagramme de résidus pondérés: Continent et genre XXe siècle
 ![diagramme de résidus pondérés](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/genre_aire_20_resid_ponderes.jpg)
 
-#### Diagramme de résidus pondérés par génération pour le XXe siècle
+### Tableau de contingence: Continent, genre et génération XXe siècle
+![tableau contingence 3](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tableau_20.png)
+#### Calcule du Chi2 et de l'indépendance
+![Chi2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/Chi2_variance.png)
+#### Diagramme de résidus pondérés: Continent, genre et génération XXe siècle
 ![diagramme de résidus pondérés](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/genre_periode20_aire_resid_ponderes.jpg)
 
-Pour l'analyse factorielle, il faut se référer [au carnet python](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/analyse_genre.ipynb).
+### Analyse factorielle
+l'Analyse factorielle a pour but d'exprimer ce que nous pouvons voir sur le diagramme de résidus pondérés.
+#### Premier plan factoriel
+![plan facto 1](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/premier_plan_factoriel1.jpg)
+![map1](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/factor_map1.png)
+#### Deuxième plan factoriel
+![factoriel2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/deuxieme_plan_factoriel.png)
+![map2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/factor_map2.png)
 
