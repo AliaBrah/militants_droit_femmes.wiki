@@ -32,7 +32,7 @@ Cette recherche a pour but de répondre aux questions suivantes:
 Notre analyse porte sur une population d'environ 6000 personnes, qui sont nées entre 1816 et 1999 et venant du monde entier. Les données ont été extraites de Wikidata grâce à des requêtes SPARQL et elles ont été nettoyées grâce à des requêtes SQL sur une base de données:
 
 * [Requêtes SPARQL sur Wikidata pour la population des militant.es](https://github.com/AliaBrah/militants_droit_femmes/wiki/Requêtes-Wikidata-semestre-2)
-* [Base de données](
+* [Base de données](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/base_donnee/S_2_militant.db)
 
 ## Analyses
 Pour répondre aux différentes questions, nous nous appuyons sur différentes méthodes d'analyse de données: statistiques descriptives, analyse spatiale et analyse de réseaux:
