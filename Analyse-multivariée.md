@@ -12,14 +12,13 @@ De plus, nous avons exclu certaines modalités qui sont les moins fréquentes. C
 ### Combinaisons les plus fréquentes
 ![combi_freq](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/combinaison_freq.png)
 
-**Conclusion**
 * **Profils les plus fréquents**: une personne originaire d'Asie, née entre 1966 et 1990 qui milite pour plus de droits humains et qui a comme activité d'être écrivain.ne.
 * **Profils les plus fréquents**: une personne originaire d'Europe, née entre 1941 et 1965 qui milite pour plus de droits humains et qui a comme activité d'être écrivain.ne.
 ### Individus moyennement distants du profil moyen
 ![profil_moy_dist](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/profil_moyen_dist.png)
 ### Individus très distants du profil moyen
 ![profil_dist](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/profil_distant.png)
-**Conclusion**
+
 * **Profils éloignés de la moyenne**: une personne originaire d'Afrique, née entre 1991 et 2015 qui milite pour le climat et qui a comme activité d'être un scientifique spécialiste en sciences expérimentale.
 
 ### Conclusion intermédiaire
