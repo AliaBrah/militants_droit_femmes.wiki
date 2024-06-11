@@ -46,3 +46,8 @@ Nous pouvons souligner que le militantisme pour les droits LGBTQIA+ est corrél�
 ![tableau ](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tab_2_multi.png)
 
 
+# Conclusion
+L'analyse multivariée a réussi à nous donner une esquisse du profil moyen des militant.es pour les droits humains et droits des femmes, groupe de militant le plus grand. En effet, nous pouvons dire que l'écriture est une des caractéristiques des personnes qui militent pour ces deux causes.
+Cependant, à cause de problème de nettoyage de données et des difficulté de codage, ce qui est présenté ici à des limites. Limites exprimées par les doublons entre le métier et l'occupation secondaire. 
+
+
