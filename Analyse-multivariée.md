@@ -37,4 +37,12 @@ Comme nous pouvons le souligner grâce aux fréquences de chaque axe, nous avons
 ![axe 1 et 2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/ta_1.png)
 ![map factorielle](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/map_facto_multi1.png)
 ![tableau correspondance ](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tab_1_multi.png)
+
 Nous pouvons souligner que le militantisme pour les droits LGBTQIA+ est corrélé avec des origines occidentales. Nous voyons aussi une prépondérance des personnes exerçant le droit. Cela est sûrement dû à un biais dans le code python, car seulement un peu plus de 300 personnes exercent un métier lier au droit.
+
+#### Deuxième plan factoriel: axe 3 et 4
+![tab2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/ta_2.png)
+![map facto 2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/map_facto_multi2.png)
+![tableau ](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tab_2_multi.png)
+
+
