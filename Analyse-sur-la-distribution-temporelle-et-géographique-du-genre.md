@@ -13,7 +13,8 @@ Ce tableau de contingence permet de démontrer qu'il serait plus intéressant d'
 
 ### Tableau de contingence: Continent et genre XXe siècle
 ![tableau contingence XX](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tableau_20_continent.png)
-Comme nous pouvons le souligner, nous avons préférer ne pas mettre l'Océanie dans ce tableau de contingence qui sert à générer le diagramme de résidus pondérés qui suit. La raison est la même que pour la population de personnes LGBTQIA+.
+
+Comme nous pouvons le souligner, nous avons préféré ne pas mettre l'Océanie dans ce tableau de contingence qui sert à générer le diagramme de résidus pondérés qui suit. La raison est la même que pour la population de personnes LGBTQIA+.
 
 #### Diagramme de résidus pondérés: Continent et genre XXe siècle
 ![diagramme de résidus pondérés](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/genre_aire_20_resid_ponderes.jpg)
