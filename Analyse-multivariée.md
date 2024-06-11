@@ -33,3 +33,7 @@ Cependant ce qui peut-être intéressant c'est que nous pouvons faire une hypoth
 ### Analyse factorielle
 Comme nous pouvons le souligner grâce aux fréquences de chaque axe, nous avons besoin au minimum de quatre plans factorielle pour pouvoir exprimer les variances qui existent dans cette analyse multivariée.
 ![fréquence cumulée](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/freq_multi.png)
+#### Premier plan factoriel: axe 1 et 2
+![axe 1 et 2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/ta_1.png)
+![map factorielle](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/map_facto_multi1.png)
+![tableau correspondance ](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tab_1_multi.png)
