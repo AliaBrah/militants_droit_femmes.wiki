@@ -1,13 +1,13 @@
 Cette page a pour but de démontrer les profil types des militant.es, cela grâce à l'analyse multivariée. Le carnet python de cette analyse se trouve [ici](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/occupation_analyse_multivariee.ipynb).
 
-## Choix méthodologiques et des données
+# Choix méthodologiques et des données
 ![effectif par génération](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/effectif_25.jpg)
 Afin de garder une cohérence et en vue des effectifs restreints pour le XIXe siècle, nous allons appliquer l'analyse multivariée sur la population qui a vécu lors du XXe siècle, c'est-à-dire les personnes nées entre 1891 et 1999.
 De plus, nous avons exclu certaines modalités qui sont les moins fréquentes. Celles-ci sont les suivantes:
 * Pour le métier principal _d2_, nous avons mis de côté les modalités "féministe" et "religieuse_ses".
 * Pour l'occupation secondaire _d3_, nous avons mis de côté les profil où il n'y a pas d'occupation et la modalité "santé".
-## Résultats
-### Individus proche du profil moyen
+# Résultats
+## Individus proche du profil moyen
 ![profil_moy](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/profil_moyen.png)
 ### Combinaisons les plus fréquentes
 ![combi_freq](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/combinaison_freq.png)
