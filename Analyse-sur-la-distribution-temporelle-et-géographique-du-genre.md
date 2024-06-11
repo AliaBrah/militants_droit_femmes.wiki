@@ -23,6 +23,11 @@ Comme nous pouvons le souligner, nous avons préféré ne pas mettre l'Océanie 
 ![tableau contingence 3](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tableau_20.png)
 #### Calcule du Chi2 et de l'indépendance
 ![Chi2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/Chi2_variance.png)
+
+* p-value:
+* phi-2:
+* coefficient de Cramer: 
+
 #### Diagramme de résidus pondérés: Continent, genre et génération XXe siècle
 ![diagramme de résidus pondérés](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/genre_periode20_aire_resid_ponderes.jpg)
 
