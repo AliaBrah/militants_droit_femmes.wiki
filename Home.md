@@ -28,7 +28,7 @@ Cette recherche a pour but de répondre aux questions suivantes:
 * Existe-t-il des profils différents par rapport à la cause pour laquelle l'on milite ?
 * Existe-t-il des réseaux de militant.es et peut-on faire ressortir certaines personnes qui font le lien entre les différents réseaux ?
 
-## Récupération de données
+## Récupération de données et nettoyage des données
 Notre analyse porte sur une population d'environ 6000 personnes, qui sont nées entre 1816 et 1999 et venant du monde entier. Les données ont été extraites de Wikidata grâce à des requêtes SPARQL et elles ont été nettoyées grâce à des requêtes SQL sur une base de données:
 
 * [Requêtes SPARQL sur Wikidata pour la population des militant.es](https://github.com/AliaBrah/militants_droit_femmes/wiki/Requêtes-Wikidata-semestre-2)
