@@ -1,4 +1,4 @@
-Cette page a pour but de démontrer les profil types des militant.es, cela grâce à l'analyse multivariée. Le carnet python de cette analyse se trouve [ici](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/occupation_analyse_multivariee.ipynb).
+Cette page a pour but de démontrer les profils types des militant.es, cela grâce à l'analyse multivariée. Le carnet python de cette analyse se trouve [ici](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/occupation_analyse_multivariee.ipynb).
 
 # Choix méthodologiques et des données
 ![effectif par génération](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/effectif_25.jpg)
