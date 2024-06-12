@@ -13,16 +13,10 @@ Les résultats sont issus de [ce carnet python](https://github.com/AliaBrah/mili
 ![tableau de contingence 19_20](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tableau_19_20.png)
 Ce tableau de contingence permet de démontrer qu'il serait plus intéressant d'effectuer une analyse du XXe siècle, car le XIXe représente peu de personnes et beaucoup de femmes. Il n'y a d'ailleurs aucune personne LGBTQIA+. Nous allons donc utiliser les données à partir de la génération de 1891 en ne prenant pas en compte les personnes LGBTQIA+ comme leur nombre n'est pas suffisant et cela risquerait de biaiser l'analyse.
 
-### Tableau de contingence: Continent et genre XXe siècle
-![tableau contingence XX](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tableau_20_continent.png)
-
-Comme nous pouvons le souligner, nous avons préféré ne pas mettre l'Océanie dans ce tableau de contingence qui sert à générer le diagramme de résidus pondérés qui suit. La raison est la même que pour la population de personnes LGBTQIA+.
-
-#### Diagramme de résidus pondérés: Continent et genre XXe siècle
-![diagramme de résidus pondérés](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/genre_aire_20_resid_ponderes.jpg)
-
 ### Tableau de contingence: Continent, genre et génération XXe siècle
 ![tableau contingence 3](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tableau_20.png)
+Comme nous pouvons le souligner, nous avons préféré ne pas mettre l'Océanie dans ce tableau de contingence qui sert à générer le diagramme de résidus pondérés qui suit. La raison est la même que pour la population de personnes LGBTQIA+.
+
 #### Calcule du Chi2 et de l'indépendance
 ![Chi2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/Chi2_variance.png)
 
