@@ -20,9 +20,7 @@ Comme nous pouvons le souligner, nous avons préféré ne pas mettre l'Océanie 
 #### Calcule du Chi2 et de l'indépendance
 Ces calculs ont pour but d'évaluer s'il existe une relations entre les variables ou si celles-ci sont indépendantes.
 ![Chi2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/Chi2_variance.png)
-
-* Chi2: La valeur du Chi2 nous permet de rejeter l'hypothèse zéro, c'est à dire que nous rejetons l'hypothèse d'indépendance entre les variables.
-* p-value:
+* p-value: La valeur de la p-value est en dessous du seuil de 5%, ce qui nous permet de rejeter l'hypothèse nulle, c'est à dire de rejeter l'indépendance entre les variables.
 * phi-2: La valeur du phi-2 n'est pas très élevée ce qui exprime, certes un le lien entre les variables, mais sans une grande variance. 
 * coefficient de Cramer: La valeur du coefficient de Cramer est plutôt faible, ce qui signifie que la force de relation entre les variables l'est aussi.
 
