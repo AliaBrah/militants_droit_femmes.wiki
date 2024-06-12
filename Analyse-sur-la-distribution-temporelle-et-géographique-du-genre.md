@@ -5,6 +5,8 @@ Cette page a pour but de démontrer la distribution dans le temps des effectifs 
 Les résultats sont issus de [ce carnet python](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/distribution%20_naissance_temps.ipynb).
 ![graphique de distribution dans le temps](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/naissances_distribution_10ans_genre.jpg)
 
+Nous pouvons souligner grâce à ce diagramme en barre qu'il y a une prépondérance des femmes dans la population de militant.es lors du XIXe siècle. Cela évolue lors du XXe siècle, avec une proportion de femmes et d'hommes presque équivalente.  
+
 ## Analyse bivariée de la proportion de femmes et d'hommes dans le temps et par continent lors du XXe siècle
 Les résultats sont issus de [ce carnet python](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/analyse_genre.ipynb).
 ### Tableau de contingence de la population totale
