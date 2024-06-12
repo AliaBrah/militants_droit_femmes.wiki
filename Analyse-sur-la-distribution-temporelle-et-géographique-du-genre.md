@@ -21,9 +21,10 @@ Comme nous pouvons le souligner, nous avons préféré ne pas mettre l'Océanie 
 Ces calculs ont pour but d'évaluer s'il existe une relations entre les variables ou si celles-ci sont indépendantes.
 ![Chi2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/Chi2_variance.png)
 
+* Chi2: La valeur du Chi2 nous permet de rejeter l'hypothèse zéro, c'est à dire qu'il existe une indépendance entre les variables.
 * p-value:
-* phi-2:
-* coefficient de Cramer: la valeur du coefficient de Cramer est plutôt faible, ce qui signifie que la relation entre les variables l'est aussi.
+* phi-2: La valeur du phi-2 n'est pas très élevée ce qui exprime, certes un le lien entre les variables, mais sans une grande variance. 
+* coefficient de Cramer: La valeur du coefficient de Cramer est plutôt faible, ce qui signifie que la force de relation entre les variables l'est aussi.
 
 #### Diagramme de résidus pondérés: Continent, genre et génération XXe siècle
 ![diagramme de résidus pondérés](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/genre_periode20_aire_resid_ponderes.jpg)
