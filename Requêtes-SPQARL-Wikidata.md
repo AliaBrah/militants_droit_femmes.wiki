@@ -50,7 +50,7 @@ On obtient 6903 résultats
     }  
     ORDER BY DESC(?eff)
 Les propriétés principales qui ressortent sont l'occupation, la date de naissance, le genre, la nationalité et l'endroit de naissance. D'autres propriétés intéressantes comme l'endroit de formation peuvent aussi être pertinentes. Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/effectif_proprietes_militant_wiki_import.csv)).
-# Requête pour la table personne de la base de donnée (propriétés des personnes année de naissance et genre)
+# Requête pour la table personne de la base de données
     SELECT DISTINCT ?item ?itemLabel ?year ?genreLabel
     WHERE {
     {
