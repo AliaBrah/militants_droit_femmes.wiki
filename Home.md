@@ -35,7 +35,7 @@ Notre analyse porte sur une population d'environ 6000 personnes, qui sont nées 
 * [Base de données](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/base_donnee/S_2_militant.db)
 
 ## Analyses
-Pour répondre aux différentes questions, nous nous appuyons sur différentes méthodes d'analyse de données: statistiques descriptives, analyse spatiale et analyse de réseaux:
+Pour répondre aux questions de recherche, nous nous appuyons sur différentes méthodes d'analyse de données: statistiques descriptives, analyse spatiale et analyse de réseaux:
 * [Analyse de la distribution temporelle et géographique du genre](https://github.com/AliaBrah/militants_droit_femmes/wiki/Analyse-sur-la-distribution-temporelle-et-géographique-du-genre)
 * [Analyse multivariée](https://github.com/AliaBrah/militants_droit_femmes/wiki/Analyse-multivariée)
 * [Analyse de réseaux](https://github.com/AliaBrah/militants_droit_femmes/wiki/Analyse-de-réseaux)
