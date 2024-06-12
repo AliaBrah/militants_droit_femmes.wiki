@@ -37,12 +37,12 @@ l'Analyse factorielle a pour but d'exprimer ce que nous pouvons voir sur le diag
 #### Premier plan factoriel
 ![plan facto 1](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/premier_plan_factoriel1.jpg)
 ![map1](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/factor_map1.png)
-* Analyse dimension 1 (Axe x): Ce qui structure cet axe, qui représente 80 % de la variance est la génération du début du siècle et celle de la fin du siècle. De plus l’Asie et l’Amérique du Nord s’opposent aussi sur cet axe. Cela exprime bien ce que le diagramme de résidus pondérés démontre. C’est à dire une profil de militant du début du siècle qui vient plutôt de l’Occident.
-* Analyse dimension 2 (Axe y): Ici nous pouvons voir émerger une différence genrée par rapport aux continents. C’est-à-dire qu’il existe une prépondérance de femmes militantes en Amérique du Sud et en Afrique qui sont plutôt jeunes. Ce qui s’oppose sur cet axe aux hommes originaires d’Europe, les baby boomer et d’Asie nés entre 1966 et 1990.
+* Analyse dimension 1 (Axe x): Ce qui structure cet axe, qui représente 80 % de la variance est la génération du début du siècle et celle de la fin du siècle. De plus l’Asie et l’Amérique du Nord s’opposent aussi sur cet axe. Cela exprime bien ce que le diagramme de résidus pondérés démontre. C’est-à-dire une profil de militant du début du siècle qui vient plutôt de l’Occident.
+* Analyse dimension 2 (Axe y): Ici nous pouvons voir émerger une différence genrée par rapport aux continents. C’est-à-dire qu’il existe une prépondérance de femmes militantes, par rapport aux hommes en Amérique du Sud et en Afrique et qui sont plutôt jeunes. Cela s’oppose sur cet axe aux hommes originaires d’Europe, les baby boomer et d’Asie nés entre 1966 et 1990.
 
 #### Deuxième plan factoriel
 ![factoriel2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/deuxieme_plan_factoriel.png)
 ![map2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/factor_map2.png)
 
-* Analyse dimension 2 (Axe x): Ce deuxième plan factoriel confirme ce que nous avons constaté pour le premier. C'est-à-dire que le profil des militant.es en Amérique du Sud et en Afrique est plutôt féminin, comme il est opposé sur l'axe aux hommes. De plus, nous pouvons souligner que l'Occident se trouve au centre et donc nous pouvons dire qu'il existe sûrement une variété de profil occidental et une constance dans le nombre de militant.es.
+* Analyse dimension 2 (Axe x): Ce deuxième plan factoriel confirme ce que nous avons constaté pour le premier. C'est-à-dire que le profil des militant.es en Amérique du Sud et en Afrique est plutôt féminin, comme il est opposé sur l'axe aux hommes. De plus, nous pouvons souligner que l'Occident se trouve au centre et donc qu'il existe sûrement une variété de profil occidental et une constance dans le nombre de militant.es.
 
