@@ -18,11 +18,12 @@ Ce tableau de contingence permet de démontrer qu'il serait plus intéressant d'
 Comme nous pouvons le souligner, nous avons préféré ne pas mettre l'Océanie dans ce tableau de contingence qui sert à générer le diagramme de résidus pondérés qui suit. La raison est la même que pour la population de personnes LGBTQIA+.
 
 #### Calcule du Chi2 et de l'indépendance
+Ces calculs ont pour but d'évaluer s'il existe une relations entre les variables ou si celles-ci sont indépendantes.
 ![Chi2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/Chi2_variance.png)
 
 * p-value:
 * phi-2:
-* coefficient de Cramer: 
+* coefficient de Cramer: la valeur du coefficient de Cramer est plutôt faible, ce qui signifie que la relation entre les variables l'est aussi.
 
 #### Diagramme de résidus pondérés: Continent, genre et génération XXe siècle
 ![diagramme de résidus pondérés](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/genre_periode20_aire_resid_ponderes.jpg)
