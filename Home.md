@@ -19,7 +19,7 @@ Ce projet a pour but d'analyser le profil des personnes militant pour le droit d
 
 # Les militant.es pour les droits de l'homme, des femmes, des LGBTQIA+ et pour le climat
 ## But du projet
-Ce projet est une extension du projet ci-dessus. Nous avions commencé par une analyse très restreinte des personnes militant pour le droit des femmes. Cette population, pour des besoins méthodologiques a été élargie à différents types de militantisme. Cela dans le but d'y appliquer une analyse de statistiques descriptives afin de pouvoir rendre visibles à un niveau mondial le profil (métier, origines, réseaux,...) des militant.es.
+Ce projet est une extension du projet ci-dessus. Nous avions commencé par une analyse très restreinte des personnes militant pour le droit des femmes. Cette population, pour des besoins méthodologiques a été élargie à différents types de militantisme. Cela dans le but d'y appliquer différentes analyses, afin de pouvoir rendre visibles à un niveau mondial le profil (métier, origines, réseaux,...) des militant.es.
 
 ## Questions de la recherche
 Cette recherche a pour but de répondre aux questions suivantes: 
