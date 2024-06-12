@@ -44,3 +44,5 @@ l'Analyse factorielle a pour but d'exprimer ce que nous pouvons voir sur le diag
 ![factoriel2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/deuxieme_plan_factoriel.png)
 ![map2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/factor_map2.png)
 
+* Analyse dimension 2 (Axe x): Ce deuxième plan factoriel confirme ce que nous avons constaté pour le premier. C'est-à-dire que le profil des militant.es en Amérique du Sud et en Afrique est plutôt féminin, comme il est opposé sur l'axe aux hommes. De plus, nous pouvons souligner que l'Occident se trouve au centre et donc nous pouvons dire qu'il existe sûrement une variété de profil occidental et une constance dans le nombre de militant.es.
+
