@@ -37,6 +37,9 @@ l'Analyse factorielle a pour but d'exprimer ce que nous pouvons voir sur le diag
 #### Premier plan factoriel
 ![plan facto 1](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/premier_plan_factoriel1.jpg)
 ![map1](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/factor_map1.png)
+* Analyse dimension 1 (Axe x): Ce qui structure cet axe, qui représente 80 % de la variance est la génération du début du siècle et celle de la fin du siècle. De plus l’Asie et l’Amérique du Nord s’opposent aussi sur cet axe. Cela exprime bien ce que le diagramme de résidus pondérés démontre. C’est à dire une profil de militant du début du siècle qui vient plutôt de l’Occident.
+* Analyse dimension 2 (Axe y): Ici nous pouvons voir émerger une différence genrée par rapport aux continents. C’est-à-dire qu’il existe une prépondérance de femmes militantes en Amérique du Sud et en Afrique qui sont plutôt jeunes. Ce qui s’oppose sur cet axe aux hommes originaires d’Europe, les baby boomer et d’Asie nés entre 1966 et 1990.
+
 #### Deuxième plan factoriel
 ![factoriel2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/deuxieme_plan_factoriel.png)
 ![map2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/factor_map2.png)
