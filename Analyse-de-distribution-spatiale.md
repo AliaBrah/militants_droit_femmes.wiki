@@ -13,3 +13,7 @@ Nous pourrions encore différencier les personnes par rapport à la cause pour l
 
 ## Carte pays de naissance
 La seconde carte démontre l'évolution des effectifs dans le temps par pays. Pour ce faire, nous avons divisé les effectifs complet par génération. La carte est disponible [ici](https://drive.google.com/file/d/13XISsX3FlFpEGzer6BqgwjCBpXu1vJXu/view?usp=sharing).
+
+### Commentaire
+Cette carte permet de démontrer une forte présence d'occidentaux dans la population que nous analysons. De plus, il nous faut souligner le nombre élevé par rapport au reste du monde de militant.es originaires des USA, notamment lors de la période de la guerre froide. C'est aussi à ce moment-là que le nombre d'effectif venant de Russie augmente. Finalement, nous avons été surpris du nombre de militant.es originaires d'Espagne pour la génération 1975-2000.
+
