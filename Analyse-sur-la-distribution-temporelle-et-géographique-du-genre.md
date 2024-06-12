@@ -29,7 +29,7 @@ Ces calculs ont pour but d'évaluer s'il existe une relations entre les variable
 * Afrique: Nous pouvons observer une évolution des militant.es en Afrique et cela spécialement chez les femmes qui sont peu représentées dans la génération du début du XXe siècle et augmente significativement tout le long de cette période.
 * Amérique du Nord: A contrario l’Amérique du nord possède une grande proportion de militant.es au début du siècle et cela se réduit pour les deux genres.
 * Amérique du Sud: Pour ce continent, nous pouvons souligner que les militant.es sont majoritairement des femmes. Il faudrait regarder plus précisément si ce sont des militantes féministes. Ce qui correspondrait à une forte mobilisation pour la cause et surtout contre les féminicides.
-* Asie : pour l’Asie (qui regroupe tous les pays du Moyen-Orient à l’Asie de l’Est), nous pouvons souligner une augmentation de[militant.es depuis la deuxième moitié du XXe siècle et particulièrement chez les hommes.
+* Asie : pour l’Asie (qui regroupe tous les pays du Moyen-Orient à l’Asie de l’Est), nous pouvons souligner une augmentation de militant.es depuis la deuxième moitié du XXe siècle et particulièrement chez les hommes.
 * Europe: L’Europe quant à elle a apparement un nombre constant de militant.es comme nous voyons que les valeur sont toutes proches de zéro.
 
 ### Analyse factorielle
