@@ -38,7 +38,7 @@ Comme nous pouvons le souligner grâce aux fréquences de chaque axe, nous avons
 ![map factorielle](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/map_facto_multi1.png)
 ![tableau correspondance ](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tab_1_multi.png)
 
-Nous pouvons souligner que le militantisme pour les droits LGBTQIA+ est corrélé avec des origines occidentales. Nous voyons aussi une prépondérance des personnes exerçant le droit. Cela est sûrement dû à un biais dans le code python, car seulement un peu plus de 300 personnes exercent un métier lier au droit.
+Ici, nous voyons que le militantisme pour les droits LGBTQIA+ est corrélé avec des origines occidentales. Nous voyons aussi une prépondérance des personnes exerçant le droit. Cela est sûrement dû à un biais dans le code python, car seulement un peu plus de 300 personnes exercent un métier lié au droit.
 
 #### Deuxième plan factoriel: axe 3 et 4
 ![tab2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/ta_2.png)
@@ -47,7 +47,7 @@ Nous pouvons souligner que le militantisme pour les droits LGBTQIA+ est corrél�
 
 
 # Conclusion
-L'analyse multivariée a réussi à nous donner une esquisse du profil moyen des militant.es pour les droits humains et droits des femmes, groupe de militant le plus grand. En effet, nous pouvons dire que l'écriture est une des caractéristiques des personnes qui militent pour ces deux causes.
-Cependant, à cause de problème de nettoyage de données et des difficulté de codage, ce qui est présenté ici à des limites. Limites exprimées par les doublons entre le métier et l'occupation secondaire. 
+L'analyse multivariée a réussi à nous donner une esquisse du profil moyen des militant.es pour les droits humains et droits des femmes, c'est-à-dire le groupe de militant le plus grand. En effet, nous pouvons dire que l'écriture est une des caractéristiques des personnes qui militent pour ces deux causes.
+Cependant, à cause d'un problème de nettoyage des données et des difficultés de codage, nous pouvons dire que ce qui est présenté ici à ses limites. Ces dernières sont exprimées par les doublons entre le métier et l'occupation secondaire. 
 
 
