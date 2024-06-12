@@ -19,16 +19,16 @@ De plus, nous avons exclu certaines modalités qui sont les moins fréquentes. C
 ### Individus très distants du profil moyen
 ![profil_dist](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/profil_distant.png)
 
-* **Profils éloignés de la moyenne**: une personne originaire d'Afrique, née entre 1991 et 2015 qui milite pour le climat et qui a comme activité d'être un scientifique spécialiste en sciences expérimentale.
+* **Profils éloignés de la moyenne**: une personne originaire d'Afrique, née entre 1991 et 2015 qui milite pour le climat et qui a comme activité d'être un.e scientifique spécialiste en sciences expérimentales.
 
 ### Conclusion intermédiaire
-En général nous pouvons dire que le militantisme pour la cause des droits humains, des femmes et des LGBTQIA+ et lié avec une activité d'écriture et ou d'enseignement au niveau scolaire ou universitaire.
+En général nous pouvons dire que le militantisme pour la cause des droits humains, des femmes et des LGBTQIA+ est lié avec une activité d'écriture et ou d'enseignement au niveau scolaire ou universitaire.
 
-Nous pouvons souligner que ce profil est éloigné car toutes ces modalités sont peut représentées. En effet, il n'y a pas beaucoup de militants pour le climat, de personnes originaires d'Afrique, ayant une formation universitaire dans les sciences expérimentales et nées après 1991. Cela nous pouvons le voir sur l'image suivante:
+Les profils éloignés quant à eux combinent toutes les modalités qui sont peut représentées. En effet, il n'y a pas beaucoup de militants pour le climat, de personnes originaires d'Afrique, ayant une formation universitaire dans les sciences expérimentales et nées après 1991. Cela nous pouvons le voir sur l'image suivante:
 ![modalités_rare](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/modalite_rare.jpg)
  
 Il est donc normal que les profils qui combinent toutes ces modalités ressortent comme étant très éloignées de la moyenne.
-Cependant ce qui peut-être intéressant c'est que nous pouvons faire une hypothèse quant au profil type de la personne qui milite pour le climat. Elle serait plutôt jeune c'est-à-dire née après 1980, venant du Sud global, notamment de l'Amérique du Sud ou de l'Afrique et ayant eu une formation universitaire formant à un savoir très précis sur le fonctionnement climatique.
+Cependant ce qui peut être intéressant, c'est que nous pouvons faire une hypothèse quant au profil type de la personne qui milite pour le climat. Elle serait plutôt jeune c'est-à-dire née après 1980, venant du Sud global, notamment de l'Amérique du Sud ou de l'Afrique et ayant eu une formation universitaire formant à un savoir très précis sur le fonctionnement climatique.
 
 ### Analyse factorielle
 Comme nous pouvons le souligner grâce aux fréquences de chaque axe, nous avons besoin au minimum de quatre plans factorielle pour pouvoir exprimer les variances qui existent dans cette analyse multivariée.
