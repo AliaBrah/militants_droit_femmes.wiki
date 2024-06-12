@@ -75,7 +75,7 @@ Les propriétés principales qui ressortent sont l'occupation, la date de naissa
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY ?year
-Cette requête donne les données pour la base de données. Les effectifs de la population ou le genre et l'année de naissance sont renseignés s'élève à 6917 individus. Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/personne_wiki_import.csv) de cette requête. **Cette table a été importée dans [la base de données](https://github.com/AliaBrah/militants_droit_femmes/tree/main/S_2/base_donnee).**
+Cette requête donne les données pour la base de données. Les effectifs de la population ou le genre et l'année de naissance sont renseignés s'élève à 6917 individus.
 # Requête pour lister les occupations et le nombre de personnes par occupations
     SELECT DISTINCT ?occupation ?eff ?occupationLabel ?occupationDescription
     WHERE {
@@ -126,7 +126,6 @@ Nous pouvons souligner que les militant.es pour les droits humains sont majorita
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY DESC(?eff)
-Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/occupation_wiki_import.csv) de cette requête. **Cette table a été importée dans [la base de données](https://github.com/AliaBrah/militants_droit_femmes/tree/main/S_2/base_donnee).**
 
 # Requête pour créer la table de liaison entre les personnes et leurs occupations pour la base de données
     SELECT ?item ?itemLabel ?occupation ?occupationLabel
@@ -152,7 +151,6 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } 
     }  
     ORDER BY ?year
-Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/liaison_personne_occupation_wiki_import.csv) de cette requête. **Cette table a été importée dans [la base de données](https://github.com/AliaBrah/militants_droit_femmes/tree/main/S_2/base_donnee).**
 
 # Requête pour faire une table pour la base de donnée qui lie les personnes et leurs nationalités
     SELECT DISTINCT ?item ?itemLabel ?year ?nationalite ?nationaliteLabel
@@ -179,9 +177,7 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     }  
     ORDER BY ?nationaliteLabel
 
-Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/fichier_CSV/wikidata_import_nationalite.csv)
-
-# Requête pour déterminer l'endroit où les individus de la population a étudié
+# Requête pour déterminer l'endroit où les individus de la population ont étudié
     SELECT DISTINCT ?item ?itemLabel ?year ?universite ?universiteLabel
     WHERE {
     {
@@ -206,7 +202,7 @@ Voici la [table en CSV](https://github.com/AliaBrah/militants_droit_femmes/blob/
     }  
     ORDER BY ?universiteLabel
 
-# Requête pour déterminer le lieu de naissance de chaque individus de la population analysée
+# Requête pour déterminer le lieu de naissance des individus
     SELECT DISTINCT ?item ?itemLabel ?year ?lieunaissance ?lieunaissanceLabel ?coordinates # ?type ?typeLabel
     WHERE {
      {?item  wdt:P106 wd:Q28692502} # militant.e.s pour le droit des femmes
