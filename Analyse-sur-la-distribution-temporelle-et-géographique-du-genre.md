@@ -17,7 +17,7 @@ Ce tableau de contingence permet de démontrer qu'il serait plus intéressant d'
 ![tableau contingence 3](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tableau_20.png)
 Comme nous pouvons le souligner, nous avons préféré ne pas mettre l'Océanie dans ce tableau de contingence qui sert à générer le diagramme de résidus pondérés qui suit. La raison est la même que pour la population de personnes LGBTQIA+.
 
-#### Calcule du Chi2 et de l'indépendance
+#### Calcule du Chi2
 Ces calculs ont pour but d'évaluer s'il existe une relations entre les variables ou si celles-ci sont indépendantes.
 ![Chi2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/Chi2_variance.png)
 * p-value: La valeur de la p-value est en dessous du seuil de 5%, ce qui nous permet de rejeter l'hypothèse nulle, c'est à dire de rejeter l'indépendance entre les variables.
