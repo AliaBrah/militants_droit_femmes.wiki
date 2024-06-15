@@ -20,9 +20,9 @@ Comme nous pouvons le souligner, nous avons préféré ne pas mettre l'Océanie 
 #### Calcule du Chi2
 Ces calculs ont pour but d'évaluer s'il existe une relation entre les modalités ou si celles-ci sont indépendantes.
 ![Chi2](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/Chi2_variance.png)
-* p-value: La valeur de la p-value est en dessous du seuil de 5%, ce qui nous permet de rejeter l'hypothèse nulle, c'est à dire de rejeter l'indépendance entre les variables.
-* phi-2: La valeur du phi-2 n'est pas très élevée ce qui exprime, certes un le lien entre les variables, mais sans une grande variance. 
-* coefficient de Cramer: La valeur du coefficient de Cramer est plutôt faible, ce qui signifie que la force de relation entre les variables l'est aussi.
+* p-value: La valeur de la p-value est en dessous du seuil de 5%, ce qui nous permet de rejeter l'hypothèse nulle, c'est à dire de rejeter l'indépendance entre les modalités.
+* phi-2: La valeur du phi-2 n'est pas très élevée ce qui exprime, certes un le lien entre les modalités, mais sans une grande variance. 
+* coefficient de Cramer: La valeur du coefficient de Cramer est plutôt faible, ce qui signifie que la force de relation entre les modalités l'est aussi.
 
 #### Diagramme de résidus pondérés: Continent, genre et génération XXe siècle
 ![diagramme de résidus pondérés](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/genre_periode20_aire_resid_ponderes.jpg)
