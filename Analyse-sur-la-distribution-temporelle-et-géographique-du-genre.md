@@ -11,7 +11,7 @@ Nous pouvons souligner grâce à ce diagramme en barre qu'il y a une prépondér
 Les résultats sont issus de [ce carnet python](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/analyse_genre.ipynb).
 ### Tableau de contingence de la population totale
 ![tableau de contingence 19_20](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tableau_19_20.png)
-Ce tableau de contingence permet de démontrer qu'il serait plus intéressant d'effectuer une analyse du XXe siècle, car le XIXe représente peu de personnes et beaucoup de femmes. Il n'y a d'ailleurs aucune personne LGBTQIA+. Nous allons donc utiliser les données à partir de la génération de 1891 en ne pas prendre en compte les personnes LGBTQIA+, car leur nombre restreint risquerait de biaiser l'analyse.
+Ce tableau de contingence permet de démontrer qu'il serait plus intéressant d'effectuer une analyse du XXe siècle, car le XIXe représente peu de personnes et beaucoup de femmes. Il n'y a d'ailleurs aucune personne LGBTQIA+. Nous allons donc utiliser les données à partir de la génération de 1916 en ne pas prendre en compte les personnes LGBTQIA+, car leur nombre restreint risquerait de biaiser l'analyse.
 
 ### Tableau de contingence: Continent, genre et génération XXe siècle
 ![tableau contingence 3](https://github.com/AliaBrah/militants_droit_femmes/blob/main/S_2/carnets/images/tableau_20.png)
